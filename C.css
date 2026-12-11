@@ -1,0 +1,4686 @@
+*{
+  margin:0;
+  padding:0;
+
+
+    font-family: "Source Code Pro", monospace;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+
+}
+body{
+  background: rgb(179,179,179);
+background: linear-gradient(90deg, rgba(179,179,179,1) 30%, rgba(241,241,241,1) 50%, rgba(182,182,182,1) 70%);
+}
+.LogoText{
+width: 15rem;
+height: 2rem;
+}
+.logoblack{
+  width: 10px;
+height: 3rem;
+} 
+/*-------- Newsletter  ------*/
+#modal-close-btn{
+  margin: 2rem;
+  font-size: 2rem;
+  color: #315401;
+}
+.des{
+  color: #04fc08;
+  font-size: 1.2rem;
+}
+.newsletter-popup{
+  display: flex;
+  flex-direction:row-reverse;
+  justify-content: center;
+  position: fixed;
+  right: 0;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  border-radius: 5px;
+  box-shadow: 0px 0px 6px 2px #000000;
+  background-color: #315401e0;
+  color: #ffffff;
+}
+.newsletter-popup-left{
+  width: 50%;
+  background-color: #1c1c1c;
+  padding: 2rem 2rem;
+  border-top-left-radius: 25px;
+  border-bottom-left-radius: 25px;
+}
+.LogoIcon{
+  display: flex;
+  justify-content: center;
+}
+.LogoIcon img{
+  width: 7rem;
+
+}
+.newsletter-popup-content{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem;
+}
+.newsletter-popup-text h1{
+  font-size: 3rem;
+}
+.newsletter-popup-text p{
+  font-size: 1.4rem;
+  text-align: justify;
+}
+.form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  margin: 4rem 0 0 0;
+}
+.form-inputs-block{
+ display: flex;
+ gap: 1rem;
+}
+.form-inputs{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.form-inputs label{
+ font-size: 1.3rem;
+}
+.form-inputs-block input{
+  color: #04fc08;
+  font-size: 1.5rem;
+  padding: .5rem 2rem;
+  background-color: #000000b6;
+  
+  border: none;
+}
+.modal-btn{
+  font-size: 1.5rem;
+  border: none;
+  padding: .2rem 1rem;
+  background-color: #04fc08;
+}
+.modal-choice-btns{
+  display: flex;
+  gap: 2rem;
+}
+.newsletter-popup-Img img{
+  width: 35rem;
+  height: 48rem;
+  border-radius: 25px;
+  margin:-1.3rem 0 -.5rem -1rem;
+
+}
+/*-------- Header  ------*/
+.navbar-block{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nLogo {
+  padding: .5rem;
+  margin: 1rem 2rem;
+}
+.nLogo img{
+  width: 4rem;
+}
+.navbar-link ul{
+  display: flex;
+  align-items: center;
+
+  padding: 1rem 5rem 1rem .5rem;
+}  
+.navbar-link ul li{ 
+  margin: 0 1rem;
+  font-size: 1.5rem;
+  color: #000000;
+  list-style: none;
+  text-decoration: none;  
+}
+.navbar-link ul li a{
+  color: #000000;
+  text-decoration: none;
+}
+a:link {
+  text-decoration: none;
+  color: #ffffff;
+}
+a:visited {
+  text-decoration: none;
+  color: #ffffff;
+}
+a:hover {
+  text-decoration: none;
+}
+a:active {
+  text-decoration: none;
+  color: #ffffff;
+}
+.Mobiel-Nav-Header-Btn{
+  display: none;
+}
+.sidenav{
+  display: none;
+}
+.nameS{
+  color: #04fc08;
+  font-size: 1.2em;
+  text-shadow: 2px 2px 4px rgb(0, 0, 0);
+}
+.switch {
+  margin: 1rem 2rem;
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+.switch input { 
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #7C7C7C;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: #000000;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+input:checked + .slider {
+  background-color: #5df321;
+}
+input:focus + .slider {
+  box-shadow: 0 0 1px #325401;
+}
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+/* Rounded sliders */
+.slider.round {
+  border-radius: 34px;
+}
+.slider.round:before {
+  border-radius: 50%;
+}
+
+
+
+
+/*-------- Hero Section -----*/
+.Mobile-Hero-Section{
+  height: 50rem;
+  background-image: url("Images/Img/Driving.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: flex-end;
+}
+.Mobile-Hero-Container{
+ margin: 0 0 -5rem 0;
+}
+.Mobile-Hero-text-Container{
+  width: 50rem;
+  background-color: #04fc08;
+}
+.Mobile-Hero-text-Container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 2rem;
+
+}
+.Mobile-Hero-text-Container h2{
+  font-size:25px;
+}
+.Mobile-Hero-text-Container h1{
+  margin: 1em 0;
+  font-size: 35px;
+  font-weight: 1000;
+}
+.Mobile-Hero-Btn-Container{
+  width: 325px;
+  height: 42px;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: -1.1em 0 0 13em;
+  padding: 1rem ;
+  color: #ffffff;
+  background-color: black;
+
+}
+/*-------- About-Us Section -----*/
+.About-Us{
+  margin: 10rem 0;
+}
+.triangle-Right {
+  display: flex;
+  justify-content: right;
+}
+.triangle-Right  img{
+  width: 52rem;
+  height: 15rem;
+}
+.mAu-Title{
+  display: flex;
+  justify-content: right;
+}
+.mAu-Title h1{
+  width: 10em;
+  font-size: 3em;
+  font-weight: 600;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  margin: -2em 0 0 0;
+}
+.Au-text-Container{
+  color: #ffffff;
+  width: 100%;
+  height: 64.7vh;
+  margin:-3rem 0 0 0;
+  background-image: url("Images/Img/GasstaionWeb.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.Au-text-Container span{
+  color: #04fc08;
+}
+.Au-text-Container p{
+  width: 20em;
+  font-size: 2rem;
+  text-align: justify;
+  margin: 0px 0 7em 0;
+  padding: 8rem;
+ background-color: #325401;
+}
+.Mobile-Au-text-Container{
+  display: none;
+}
+/*-------- Mobile-Benefits Section -----*/
+.Benefits{
+  margin: 0 0 1em 0;
+}
+.triangle-left img{
+  width: 52rem;
+  height: 15rem;
+  margin: -2em 0 0 2rem;
+}
+.Benefits .Mobile-Title-Benefits h1{
+  font-size: 4em;
+  font-weight: 600;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  margin: -2em 0 0 .5em;
+}
+.btn-Block-container{
+  margin: 0 8rem;
+}
+/*-------- Mobile-Benefits-Btns-1-Section -----*/
+.Benefits-Btn-Container{
+  width: 100%;
+  height: 350px;
+  display: flex;
+  color: #ffffff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin: 10rem 0 ;
+  background-image: url("Images/Img/Km.webp");
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  
+}
+.Benefits-Btn-Container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} 
+.Benefits-Btn-Container h1{
+  padding: 2rem;
+  font-size: 3rem ;
+  background-color: #315401a6;
+}
+.Mobile-Benefits-Btn-MDLEDC-content{
+  display: none;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin: 0 5rem;
+}
+.Mobile-Benefits-Btn-MDLEDC-content-Img img{
+  width: 20rem;
+  margin: -3rem 1rem 1rem 1rem;
+}
+.Mobile-Benefits-Btn-MDLEDC-content-P{
+  margin: 0 2rem;
+  font-size: 2rem;
+  text-align: justify;
+}
+.webpopup{
+  display: none;
+  color:#ffffff;
+  flex-direction: column;
+  justify-content: center;
+  position: absolute;
+  align-items: center;
+  background-color: #7c7c7ce6;
+  padding: 4rem;
+  font-weight: 600;
+  border-radius: 2rem;
+
+}
+.web-top-popup-btn-container{
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+}
+#fa-solid-fa-x-web{
+  font-size: 2rem;
+  margin: 0 0 0 15rem;
+}
+.web-top-popup-btn-container h2{
+  font-size: 2.5rem;
+}
+.web-bottom-popup-btn-container .logoTag{
+  width: 20rem;
+  padding: 2rem;
+} 
+/*-------- Mobile-Benefits-Btns-2-Section -----*/
+.Benefits-Btn2-Container{
+  width: 100%;
+  height: 350px;
+  display: flex;
+  color: #ffffff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin: 10rem 0 ;
+  background-image: url("Images/Img/gas.webp");
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.Benefits-Btn2-Container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Benefits-Btn2-Container h1{
+  padding: 2rem;
+  font-size: 3rem ;
+  background-color: #315401a6;
+}
+.Mobile-Benefits-Btn-RDE-content{
+  display: none;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin: 0 5rem;
+}
+.Mobile-Benefits-Btn-RDE-content-Img img{
+  width: 20rem;
+  margin: -3rem 1rem 1rem 1rem;
+}
+.Mobile-Benefits-Btn-RDE-content-P p{
+  margin: 0 2rem;
+  font-size: 3rem;
+  text-align: justify;
+}
+/*-------- Mobile-Benefits-Btns-3-Section -----*/
+.Benefits-Btn3-Container{
+ width: 100%;
+ height: 350px;
+ display: flex;
+ color: #ffffff;
+ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+ margin: 10rem 0 ;
+ background-image: url("Images/Img/Fix.webp");
+ background-attachment: fixed;
+ background-position: center;
+ background-repeat: no-repeat;
+ background-size: cover;
+}
+.Benefits-Btn3-Container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Benefits-Btn3-Container h1{
+  padding: 2rem;
+  font-size: 3rem ;
+  background-color: #315401a6;
+}
+.Mobile-Benefits-Btn-MDM-content{
+ display: none;
+}
+.Mobile-Benefits-Btn-MDM-content img{
+ width: 6rem;
+ height: 7rem;
+ padding: 1rem 0;
+
+}
+.Mobile-Benefits-Btn-MDM-content{
+ display: none;
+ flex-direction: row;
+ align-items: center;
+ justify-content: center;
+ margin: 0 5rem;
+}
+.Mobile-Benefits-Btn-MDM-content-Img img{
+  width: 20rem;
+  height: 20rem;
+  margin: -3rem 1rem 1rem 1rem;
+
+
+}
+.Mobile-Benefits-Btn-MDM-content-P p{
+  margin: 0 2rem;
+  font-size: 3rem;
+  text-align: justify;
+}
+#fa-solid-fa-x-web-two{
+  font-size: 2rem;
+  margin: 0 0 0 15rem;
+}
+/*-------- Mobile-Benefits-Btns-4-Section -----*/
+.Benefits-Btn4-Container{
+ width: 100%;
+ height: 350px;
+ display: flex;
+ color: #ffffff;
+ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+ margin: 10rem 0 ;
+ background-image: url("Images/Img/Power.webp");
+ background-attachment: fixed;
+ background-position: center;
+ background-repeat: no-repeat;
+ background-size: cover;
+
+
+}
+.Benefits-Btn4-Container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Benefits-Btn4-Container h1{
+  padding: 2rem;
+  font-size: 3rem ;
+  background-color: #315401a6;
+}
+.Benefits-Btn4-Container h1{
+ padding: 1rem 0;
+ background-color: #315401a6;
+}
+.Mobile-Benefits-Btn-ADLPDM-content{
+ display: none;
+}
+.Mobile-Benefits-Btn-ADLPDM-content img{
+ width: 6rem;
+ height: 7rem;
+ padding: 1rem 0;
+
+}
+.Mobile-Benefits-Btn-ADLPDM-content{
+ display: none;
+ flex-direction: row;
+ align-items: center;
+ justify-content: center;
+ margin: 0 5rem;
+}
+.Mobile-Benefits-Btn-ADLPDM-content-Img img{
+  width: 20rem;
+  height: 20rem;
+  margin: -3rem 1rem 1rem 1rem;
+
+
+}
+.Mobile-Benefits-Btn-ADLPDM-content-P p{
+  margin: 0 2rem;
+  font-size: 3rem;
+  text-align: justify;
+
+
+}
+#fa-solid-fa-x-web-three{
+  font-size: 2rem;
+  margin: 0 0 0 15rem;
+}
+/*-------- Our Promis Section -----*/
+.mobileRighttriangle{
+  display: none;
+}
+ #triangle-Right-NP {
+  display: flex;
+  justify-content: right;
+  margin: 12rem 0 0 0;
+}
+.NP-Title{
+  display: flex;
+  justify-content: right;
+}
+.NP-Title h1{
+  width: 10em;
+  font-size: 3em;
+  font-weight: 600;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  margin: -2em 0 0 0;
+}
+.Mobile-NP-text-Container {
+  padding: 6rem ;
+  background-color: #7C7C7C;
+}
+.Mobile-NP-text-Container p{
+  font-size: 2rem;
+  text-align: justify;
+}
+.Mobile-NP-Block{
+  width: 50%;
+  display:flex ;
+  flex-direction: column;
+  background-color: #7C7C7C;
+}
+.Mobile-NP-Badge-Container{
+  display: flex;
+  justify-content: center;
+}
+.Mobile-NP-Badge-Container img{
+  width: 25rem;
+  height: 11rem;
+  padding: 2rem;
+  
+}
+.Mobile-Our-Promis-NP{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem 0 ;
+}
+.Mobile-Our-Promis-NP-Img img{
+  width:35rem;
+}
+/*-------- Buy Now Section -----*/
+ /*-------- Mobile Buy Now Section -----*/
+.Mobile-Buy-Now{
+  margin: 5rem 0;
+}
+ .Mobile-Benefits{
+  display:flex;
+  flex-direction: column;
+  width: 22rem;
+}
+.triangle-left img{
+  width: 52rem;
+  height: 15rem;
+  margin: 5em 0 0 0;
+}
+.Mobile-Buy-Now .Mobile-Title-Benefits h1{
+  font-size: 3em;
+  font-weight: 600;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  margin: -2em 0 0 .5em;
+}
+.Mobile-BN-text-Container{
+  display: flex;
+  font-size: 1.5rem;
+  text-align: justify;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 5rem 1rem 2rem 1Rem;
+}
+.E-Title{
+  display: flex;
+  justify-content: right;
+}
+.E-Title h1{
+  width: 5em;
+  font-size: 3em;
+  font-weight: 600;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  margin: -1.5em 0 5rem 0;
+}
+.logoTittle{
+  display: flex;
+ justify-content: center;
+}
+.logoTittle h1{
+  color: #ffffff;
+  font-size: 1.5rem;
+  text-shadow: 1px 1px 2px black;
+}
+.Mobile-BN-text-Container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+.Mobile-BN-text-Container p{
+  font-size: 2rem;
+  text-align: justify;
+  margin: 2rem ;
+}
+.Mobile-BN-Btn-Container-Tags{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+.logoTittle h1{
+  font-size: 4em;
+}
+.logoTag{
+  width: 15rem;
+}
+.Mobile-Buy-Now-Block{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 10rem 7rem ;
+}
+.Mobile-Buy-Now-Block-content-img img{
+  width: 50rem;
+}
+.Mobile-Buy-Now-Block-top{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.Mobile-BN-Btn-Container-Tags-block{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 3rem;
+}
+
+
+
+/*-------- Choose Section -----*/
+#web-E-Title h1{
+  font-size: 4rem;
+}
+.parent-div{
+  display: none;
+}
+.web-Mobile-Choose{
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  gap: 3rem;
+  margin: 3rem 0;
+
+}
+.web-Mobile-Choose img{
+  width: 20rem;
+
+}
+.Bag-pills-container{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.showPillbag{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+#pillOne{
+  color: #111;
+  border-radius: 10%;
+  background: greenyellow;
+  box-shadow: 5px -2px 150px greenyellow;
+}
+#pillTwo{
+  color: #111;
+  border-radius: 10%;
+  background: #325401;
+  box-shadow: 5px -2px 150px #325401;
+}
+#pillThree{
+  color: #111;
+  border-radius: 10%;
+  background: #000000;
+  box-shadow: 5px -2px 150px #000000;
+}
+.Bag-pills-container-content{
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  background-color: #000000e6;
+ 
+}
+.Bag-pills-container-content-top{
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+.Bag-pills-container-content-top h1{
+ font-size: 4rem;
+}
+.Bag-pills-container-content-top img{
+  width: 5rem;
+  height: 5rem;
+}
+.Bag-pills-container-content{
+  width: 40rem;
+}
+.Bag-pills-container-content ul li{
+ font-size: 1.5rem;
+ text-decoration: none;
+ color: #ffffff;
+ list-style-type: none;
+ padding:  .6rem ;
+}
+.Bag-pills-container-content a{
+  font-size: 2rem;
+  margin: 2rem 0;
+  padding: .5rem 2rem;
+  border: 2px solid #04fc08;
+  cursor: pointer;
+}
+
+.Bag-pills-container-content a:active {
+  background-color: #3e8e41;
+  box-shadow: 0 5px #666;
+  transform: translateY(4px);
+}
+#BTPCContent{
+  border-radius: 2rem;
+  margin: 0  0 0 80rem;
+  padding: 5rem;
+  
+}
+#BTHPCContent{
+  border-radius: 2rem;
+  margin: 0  0 0 80rem;
+  padding: 5rem;
+}
+#BFPCContent{
+  border-radius: 2rem;
+  margin: 0 80rem 0 0 ;
+  padding: 5rem;
+}
+/*-------- Pop-up Section -----*/
+.popup {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #04fc08;
+  padding: 40px;
+  border: 2px solid #000000;
+  border-radius: 10px;
+  z-index: 9999;
+}
+.popup h2{
+  font-size: 2rem;
+  font-weight: 600;
+}
+.overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 9998;
+}
+.popup-btn-container{
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+/*-------- Contact Section -----*/
+.Mobile-Contact{
+  margin: 8rem 0;
+}
+
+.Mobile-contact-text-Container{
+  display: flex;
+  font-size: 1.5rem;
+  text-align: justify;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 5rem 1rem 3rem 1rem;
+}
+@keyframes stretchAnimation {
+  from { width: 0px; background-color: transparent; }
+  to { width: 300px; background-color: #04fc08; }
+}
+ /* Define the CSS for the button */
+ .btn {
+  width: 300px;
+  margin: 2rem 0;
+  font-size: 2.5rem;
+  padding: .5rem 2rem;
+  color: #000000;
+  background-color: #04fc08;
+  border-radius: 5px;
+  cursor: pointer;
+  border: none;
+  box-shadow: rgb(0, 0, 0) 1px 0 10px;
+}
+/* Change background color on hover */
+.btn:hover {
+  color: #ffffff;
+  background-color:#325401;
+}
+/* Change background color when active */
+.btn.active {
+  animation-name: stretchAnimation;
+  animation-duration: 5s;
+  animation-fill-mode: backwards;
+}
+/* Define some basic styles for demonstration */
+.content {
+  height: 20px; /* Add enough height to allow scrolling */
+}
+#MTBch1{
+  color: #ffffff;
+  font-size: 3rem;
+  margin: -8rem 0 0 2rem;
+}
+.Mobile-Contact-block .Mobile-Contact-block-img img{
+  width: 45rem;
+  transform: rotate(-12.9deg);
+}
+.Mobile-contact-text-Container p{
+  font-size: 2rem;
+  margin: 0 6rem; 
+}
+.Mobile-Responsabilidad-text-Container{
+  display: flex;
+  flex-direction: row;
+  font-size: 1.5rem;
+  text-align: justify;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 1rem 1rem 3rem 1rem;
+}
+.Mobile-Contact-block{
+  display: flex;
+}
+
+
+/*-------- Responsabilidad Section -----*/
+.Mobile-Responsabilidad .E-Title h1{
+  font-size: 4rem;
+  margin: -8rem  10rem 0 0;
+}
+#E-Title-DDR-b{
+  font-size: 2.5rem;
+  margin: -1rem 150px 0 0 ;
+}
+#MRTC-R {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin: 4rem;
+}
+#MRTC-R p{
+  font-size: 2rem;
+  width: 70rem;
+}
+#MRTC-R img{
+  width: 20rem;
+  margin: 0 3rem;
+}
+
+/*-------- Footer Section -----*/
+footer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #191919;
+  padding: 3rem 0;
+}
+.footer-Contact-Info{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  color: #ffffff;
+  margin: 1.5rem;
+}
+.footer-Contact-Info-icons{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background-color: #31540187;
+  padding: 1rem 6rem;
+}
+.footer-Contact-Info-icons:hover {
+  background-color: #315401;
+}
+.footer-Contact-Info-icons a{
+ font-size: 1.2rem;
+}
+.footer-Contact-Info-icons .fa-solid{
+ font-size: 2rem;
+ border: 2px solid #04fc08;
+ border-radius: 50%;
+ padding: 1rem;
+}
+.Mobile-middle-footer-content{
+  display: none;
+}
+.footer-nav-center{
+  display: flex;
+  margin: 5rem 0;
+  gap:4rem ;
+}
+.footer-nav-center-block-span{
+  color: #ffffff;
+}
+.footer-nav-center-left{
+  display: flex;
+  gap: 3rem;
+ 
+
+}
+.footer-nav-center-right{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+}
+.footer-nav-center-right input{
+  height: 3rem;
+  width: 20rem;
+}
+.footer-nav-center-right button{
+  font-size: 1.5rem;
+  padding: .6rem 2rem;
+}
+.footer-nav-center-block-span{
+  font-size: 1.7rem;
+}
+.footer-nav-center-Content ul li{
+  color: #315401;
+  list-style-type: none;
+  font-size: 1.5rem;
+}
+.input-block{
+  display: flex;
+  
+}
+.email-input{
+  color: #ffffff;
+  font-size: 1.5rem;
+}
+.footer-nav-center-right-top button{
+  background-color: #04fc08;
+  
+}
+.footer-logo img{
+  width: 35rem;
+}
+.Line{
+  width: 70%;
+  height: 3px;
+  background-color: #04fc08;
+
+}
+.footer-nav-bottom{
+  display: flex;
+  justify-content: space-evenly;
+  margin: 2rem 0 0 0;
+ 
+}
+.Copyright-block span{
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+.footer-nav-Social-Media a{
+  font-size: 2rem;
+  background-color: #315401;
+  padding: .5rem;
+  margin: 0 .5rem;
+  border-radius: 100%;
+}
+
+@media(max-width:1665px){
+.LogoText{
+  width: 10rem;
+  height: 1.5rem;
+}
+/*-------- Mobile-Benefits-Btns-1-Section -----*/
+.Benefits-Btn-Container{
+  height: 250px;
+  margin: 8rem 0 ;
+}
+.Benefits-Btn-Container h1{
+  font-size: 3rem ;
+}
+.Mobile-Benefits-Btn-MDLEDC-content{
+  margin: 0 1.5rem;
+}
+.Mobile-Benefits-Btn-MDLEDC-content-Img img{
+  width: 18rem;
+  margin: 0;
+}
+.Mobile-Benefits-Btn-MDLEDC-content-P{
+  margin: 0 2rem;
+  font-size: 1.5rem;
+}
+.webpopup{
+  display: none;
+  color:#ffffff;
+  flex-direction: column;
+  justify-content: center;
+  position: absolute;
+  align-items: center;
+  background-color: #7c7c7ce6;
+  padding: 4rem;
+  font-weight: 600;
+  border-radius: 2rem;
+
+}
+.web-top-popup-btn-container{
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+}
+#fa-solid-fa-x-web{
+  font-size: 2rem;
+  margin: 0 0 0 15rem;
+}
+.web-top-popup-btn-container h2{
+  font-size: 2.5rem;
+}
+.web-bottom-popup-btn-container .logoTag{
+  width: 20rem;
+  padding: 2rem;
+} 
+/*-------- Mobile-Benefits-Btns-2-Section -----*/
+.Benefits-Btn2-Container{
+  height: 250px;
+  margin: 8rem 0;
+}
+
+.Benefits-Btn2-Container h1{
+  font-size: 3rem;
+}
+.Mobile-Benefits-Btn-RDE-content{
+  margin: 0 1.5rem;
+}
+.Mobile-Benefits-Btn-RDE-content-Img img{
+  width: 18rem;
+  margin: 0;
+}
+.Mobile-Benefits-Btn-RDE-content-P p{
+  margin: 0 2rem;
+  font-size: 1.5rem;
+}
+/*-------- Mobile-Benefits-Btns-3-Section -----*/
+.Benefits-Btn3-Container{
+  height: 250px;
+  margin: 8rem 0;
+}
+.Benefits-Btn3-Container h1{
+  font-size: 3rem;
+}
+.Mobile-Benefits-Btn-MDM-content{
+  margin: 0 1.5rem;
+}
+.Mobile-Benefits-Btn-MDM-content img{
+ width: 10rem;
+ height: 11rem;
+ margin: 0;
+}
+.Mobile-Benefits-Btn-MDM-content{
+  margin: 0 1.5rem;
+}
+.Mobile-Benefits-Btn-MDM-content-P p{
+  margin: 0 2rem;
+  font-size: 1.5rem;
+}
+#fa-solid-fa-x-web-two{
+  font-size: 2rem;
+  margin: 0 0 0 15rem;
+}
+/*-------- Mobile-Benefits-Btns-4-Section -----*/
+.Benefits-Btn4-Container{
+  height: 250px;
+  margin: 8rem 0;
+}
+.Benefits-Btn4-Container h1{
+  padding: 2rem;
+  font-size: 3rem ;
+  background-color: #315401a6;
+}
+.Benefits-Btn4-Container h1{
+  font-size: 3rem;
+}
+.Mobile-Benefits-Btn-ADLPDM-content{
+  margin: 0 1.5rem;
+
+}
+.Mobile-Benefits-Btn-ADLPDM-content img{
+  width: 15rem;
+  height: 15rem;
+  margin: 0;
+}
+.Mobile-Benefits-Btn-ADLPDM-content{
+  margin: 0 1.5rem;
+}
+
+.Mobile-Benefits-Btn-ADLPDM-content-P p{
+  margin: 0 2rem;
+  font-size: 1.5rem;
+}
+#fa-solid-fa-x-web-three{
+  font-size: 2rem;
+  margin: 0 0 0 15rem;
+}
+
+
+
+/*-------- Newsletter  ------*/
+#modal-close-btn{
+  margin: 2rem;
+  font-size: 2rem;
+  color: #315401;
+}
+.des{
+  color: #04fc08;
+  font-size: 1.2rem;
+}
+.newsletter-popup{
+  display: flex;
+  flex-direction:row-reverse;
+  justify-content: center;
+  position: fixed;
+  right: 0;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  border-radius: 5px;
+  box-shadow: 0px 0px 6px 2px #000000;
+  background-color: #315401e0;
+  color: #ffffff;
+}
+.newsletter-popup-left{
+  width: 50%;
+  background-color: #1c1c1c;
+  padding: 2rem 2rem;
+  border-top-left-radius: 25px;
+  border-bottom-left-radius: 25px;
+}
+.LogoIcon{
+  display: flex;
+  justify-content: center;
+}
+.LogoIcon img{
+  width: 7rem;
+
+}
+.newsletter-popup-content{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem;
+}
+.newsletter-popup-text h1{
+  font-size: 2rem;
+}
+.newsletter-popup-text p{
+  font-size: 1.2rem;
+  text-align: justify;
+}
+.form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  margin: 4rem 0 0 0;
+}
+.form-inputs-block{
+ display: flex;
+ gap: 1rem;
+}
+.form-inputs{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.form-inputs label{
+ font-size: 1.3rem;
+}
+.form-inputs-block input{
+  color: #04fc08;
+  font-size: 1.5rem;
+  padding: .5rem .5rem;
+  background-color: #000000b6;
+  
+  border: none;
+}
+.modal-btn{
+  font-size: 1.5rem;
+  border: none;
+  padding: .2rem 1rem;
+  background-color: #04fc08;
+}
+.modal-choice-btns{
+  display: flex;
+  gap: 2rem;
+}
+.newsletter-popup-Img img{
+  width: 35rem;
+  height: 40rem;
+  border-radius: 25px;
+  margin:3rem  -.5rem;
+
+}
+
+
+}
+
+
+@media(max-width:1418px){
+ /*-------- Newsletter  ------*/
+#modal-close-btn{
+  margin: 2rem;
+  font-size: 2rem;
+  color: #315401;
+}
+.des{
+  color: #04fc08;
+  font-size: 1.2rem;
+}
+.newsletter-popup{
+  display: flex;
+  flex-direction:row-reverse;
+  justify-content: center;
+  position: fixed;
+  right: 0;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  border-radius: 5px;
+  box-shadow: 0px 0px 6px 2px #000000;
+  background-color: #315401e0;
+  color: #ffffff;
+}
+.newsletter-popup-left{
+  width: 50%;
+  background-color: #1c1c1c;
+  padding: 2rem 2rem;
+  border-top-left-radius: 25px;
+  border-bottom-left-radius: 25px;
+}
+.LogoIcon{
+  display: flex;
+  justify-content: center;
+}
+.LogoIcon img{
+  width: 7rem;
+
+}
+.newsletter-popup-content{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem;
+}
+.newsletter-popup-text h1{
+  font-size: 2rem;
+}
+.newsletter-popup-text p{
+  font-size: 1rem;
+  text-align: justify;
+}
+.form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  margin: 4rem 0 0 0;
+}
+.form-inputs-block{
+ display: flex;
+ flex-direction: column;
+ gap: 1rem;
+}
+.form-inputs{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.form-inputs label{
+ font-size: 1.3rem;
+}
+.form-inputs-block input{
+  color: #04fc08;
+  font-size: 1.5rem;
+  padding: .5rem .5rem;
+  background-color: #000000b6;
+  
+  border: none;
+}
+.modal-btn{
+  font-size: 1.5rem;
+  border: none;
+  padding: .2rem 1rem;
+  background-color: #04fc08;
+}
+.modal-choice-btns{
+  display: flex;
+  gap: 2rem;
+}
+.newsletter-popup-Img img{
+  width: 35rem;
+  height: 40rem;
+  border-radius: 25px;
+  margin:3rem  -.5rem;
+
+}
+  /*-------- Header  ------*/
+  .navbar-block{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .nLogo {
+    padding: .5rem;
+    margin: 1rem 2rem;
+  }
+  .nLogo img{
+    width: 5rem;
+  }
+  .navbar-link ul li{ 
+    margin: 0 .8rem;
+    font-size: 1.3rem;
+  }
+  .Mobiel-Nav-Header-Btn{
+    display: none;
+  }
+  .sidenav{
+    display: none;
+  }
+  .nameS{
+    color: #04fc08;
+    font-size: 1.2em;
+    text-shadow: 2px 2px 4px rgb(0, 0, 0);
+  }
+/*-------- Hero Section -----*/
+.Mobile-Hero-text-Container{
+  width: 40rem;
+  background-color: #04fc08;
+}
+.Mobile-Hero-text-Container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 2rem;
+
+}
+.Mobile-Hero-text-Container h2{
+  font-size:25px;
+}
+.Mobile-Hero-text-Container h1{
+  margin: 1em 0;
+  font-size: 35px;
+  font-weight: 1000;
+}
+.Mobile-Hero-Btn-Container{
+  width: 325px;
+  height: 42px;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: -1.1em 0 0 9em;
+  padding: 1rem ;
+  color: #ffffff;
+  background-color: black;
+
+}
+/*-------- About-Us Section -----*/
+.About-Us{
+  margin: 10rem 0;
+}
+.triangle-Right  img{
+  width: 40rem;
+  height: 10rem;
+}
+.mAu-Title h1{
+  width: 10em;
+  margin: -2em 0 0 0;
+}
+.Au-text-Container p{
+  width: 15em;
+  font-size: 2rem;
+  padding: 4rem 8rem;
+}
+.Au-text-Container{
+  color: #ffffff;
+  width: 100%;
+  height: 75vh;
+  margin:-3rem 0 0 0;
+  background-image: url("Images/Img/GasstaionWeb.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+/*-------- Mobile-Benefits Section -----*/
+.Benefits{
+  margin: 0 0 1em 0;
+}
+.triangle-left img{
+  width: 40rem;
+  height: 10rem;
+  margin: -2em 0 0 2rem;
+}
+.Benefits .Mobile-Title-Benefits h1{
+  font-size: 3em;
+  font-weight: 600;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  margin: -2em 0 0 .5em;
+}
+/*-------- Mobile-Benefits-Btns-1-Section -----*/
+.Benefits-Btn-Container{
+  width: 100%;
+  height: 350px;
+  display: flex;
+  color: #ffffff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin: 10rem 0 ;
+  background-image: url("Images/Img/Km.webp");
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.Benefits-Btn-Container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} 
+.Benefits-Btn-Container h1{
+  padding: 1.5rem;
+  font-size: 3.5rem ;
+  background-color: #315401a6;
+}
+.Mobile-Benefits-Btn-MDLEDC-content{
+  display: none;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin: 0 5rem;
+}
+.Mobile-Benefits-Btn-MDLEDC-content-Img img{
+  width: 20rem;
+  margin: -3rem 1rem 1rem 1rem;
+}
+.Mobile-Benefits-Btn-MDLEDC-content-P{
+  margin: 0 2rem;
+  font-size: 2rem;
+  text-align: justify;
+}
+/*-------- Mobile-Benefits-Btns-2-Section -----*/
+.Benefits-Btn2-Container{
+  width: 100%;
+  height: 350px;
+  display: flex;
+  color: #ffffff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin: 10rem 0 ;
+  background-image: url("Images/Img/gas.webp");
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.Benefits-Btn2-Container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Benefits-Btn2-Container h1{
+  padding: 2rem;
+  font-size: 3.5rem ;
+  background-color: #315401a6;
+}
+.Mobile-Benefits-Btn-RDE-content{
+  display: none;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin: 0 5rem;
+}
+.Mobile-Benefits-Btn-RDE-content-Img img{
+  width: 20rem;
+  margin: -3rem 1rem 1rem 1rem;
+}
+.Mobile-Benefits-Btn-RDE-content-P p{
+  margin: 0 2rem;
+  font-size: 3rem;
+  text-align: justify;
+}
+/*-------- Mobile-Benefits-Btns-3-Section -----*/
+.Benefits-Btn3-Container{
+ width: 100%;
+ height: 350px;
+ display: flex;
+ color: #ffffff;
+ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+ margin: 10rem 0 ;
+ background-image: url("Images/Img/Fix.webp");
+ background-attachment: fixed;
+ background-position: center;
+ background-repeat: no-repeat;
+ background-size: cover;
+}
+.Benefits-Btn3-Container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Benefits-Btn3-Container h1{
+  padding: 2rem;
+  font-size: 3.5rem ;
+  background-color: #315401a6;
+}
+.Mobile-Benefits-Btn-MDM-content{
+ display: none;
+}
+.Mobile-Benefits-Btn-MDM-content img{
+ width: 6rem;
+ height: 7rem;
+ padding: 1rem 0;
+
+}
+.Mobile-Benefits-Btn-MDM-content{
+ display: none;
+ flex-direction: row;
+ align-items: center;
+ justify-content: center;
+ margin: 0 5rem;
+}
+.Mobile-Benefits-Btn-MDM-content-Img img{
+  width: 20rem;
+  height: 20rem;
+  margin: -3rem 1rem 1rem 1rem;
+
+
+}
+.Mobile-Benefits-Btn-MDM-content-P p{
+  margin: 0 2rem;
+  font-size: 3rem;
+  text-align: justify;
+}
+/*-------- Mobile-Benefits-Btns-4-Section -----*/
+.Benefits-Btn4-Container{
+ width: 100%;
+ height: 350px;
+ display: flex;
+ color: #ffffff;
+ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+ margin: 10rem 0 ;
+ background-image: url("Images/Img/Power.webp");
+ background-attachment: fixed;
+ background-position: center;
+ background-repeat: no-repeat;
+ background-size: cover;
+
+
+}
+.Benefits-Btn4-Container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Benefits-Btn4-Container h1{
+  padding: 2rem;
+  font-size: 3.5rem ;
+  background-color: #315401a6;
+}
+.Benefits-Btn4-Container h1{
+ padding: 1rem 0;
+ background-color: #315401a6;
+}
+.Mobile-Benefits-Btn-ADLPDM-content{
+ display: none;
+}
+.Mobile-Benefits-Btn-ADLPDM-content img{
+ width: 6rem;
+ height: 7rem;
+ padding: 1rem 0;
+
+}
+.Mobile-Benefits-Btn-ADLPDM-content{
+ display: none;
+ flex-direction: row;
+ align-items: center;
+ justify-content: center;
+ margin: 0 5rem;
+}
+.Mobile-Benefits-Btn-ADLPDM-content-Img img{
+  width: 20rem;
+  height: 20rem;
+  margin: -3rem 1rem 1rem 1rem;
+
+
+}
+.Mobile-Benefits-Btn-ADLPDM-content-P p{
+  margin: 0 2rem;
+  font-size: 3rem;
+  text-align: justify;
+
+
+}
+/*-------- Our Promis Section -----*/
+ #triangle-Right-NP {
+  display: flex;
+  justify-content: right;
+  margin: 12rem 0 0 0;
+}
+.NP-Title{
+  display: flex;
+  justify-content: right;
+}
+.NP-Title h1{
+  width: 10em;
+  font-size: 3em;
+  font-weight: 600;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  margin: -2em 0 0 0;
+}
+.Mobile-NP-text-Container {
+  padding: 4rem ;
+  background-color: #7C7C7C;
+}
+.Mobile-NP-text-Container p{
+  font-size: 2rem;
+  text-align: justify;
+}
+.Mobile-NP-Block{
+  width: 50%;
+  display:flex ;
+  flex-direction: column;
+  background-color: #7C7C7C;
+}
+.Mobile-NP-Badge-Container{
+  display: flex;
+  justify-content: center;
+}
+.Mobile-NP-Badge-Container img{
+  width: 20rem;
+  height: 10rem;
+  padding: 2rem;
+  
+}
+.Mobile-Our-Promis-NP{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem 0 ;
+}
+.Mobile-Our-Promis-NP-Img img{
+  width:35rem;
+}
+/*-------- Buy Now Section -----*/
+ /*-------- Mobile Buy Now Section -----*/
+.Mobile-Buy-Now{
+  margin: 5rem 0;
+}
+ .Mobile-Benefits{
+  display:flex;
+  flex-direction: column;
+  width: 22rem;
+}
+.triangle-left img{
+  width: 40rem;
+  height: 10rem;
+  margin: 5em 0 0 0;
+}
+.Mobile-Buy-Now .Mobile-Title-Benefits h1{
+  font-size:3em;
+  font-weight: 600;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  margin: -2em 0 0 .5em;
+}
+.Mobile-BN-text-Container{
+  display: flex;
+  font-size: 1.5rem;
+  text-align: justify;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 5rem 1rem 2rem 1Rem;
+}
+.E-Title{
+  display: flex;
+  justify-content: right;
+}
+.E-Title h1{
+  width: 5em;
+  font-size: 2em;
+  font-weight: 600;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  margin: -1.5em 0 5rem 0;
+}
+.logoTittle{
+  display: flex;
+ justify-content: center;
+}
+.logoTittle h1{
+  color: #ffffff;
+  font-size: 2rem;
+  text-shadow: 1px 1px 2px black;
+}
+.Mobile-BN-text-Container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+.Mobile-BN-text-Container p{
+  font-size: 2rem;
+  text-align: justify;
+  margin: 2rem ;
+}
+.Mobile-BN-Btn-Container-Tags{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.logoTag{
+  width: 8rem;
+}
+.Mobile-Buy-Now-Block{
+  display: flex;
+  align-items: center;
+  margin: 6rem 5rem  0 5rem ;
+}
+.Mobile-Buy-Now-Block-content-img img{
+  width: 35rem;
+}
+/*-------- Choose Section -----*/
+#web-E-Title h1{
+  font-size: 4rem;
+}
+.parent-div{
+  display: none;
+}
+.web-Mobile-Choose{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  margin: 3rem 0;
+}
+.web-Mobile-Choose img{
+  width: 20rem;
+}
+.Bag-pills-container{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.showPillbag{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+#pillOne{
+  color: #111;
+  border-radius: 10%;
+  background: greenyellow;
+  box-shadow: 5px -2px 150px greenyellow;
+}
+#pillTwo{
+  color: #111;
+  border-radius: 10%;
+  background: #325401;
+  box-shadow: 5px -2px 150px #325401;
+}
+#pillThree{ 
+  color: #111;
+  border-radius: 10%;
+  background: #000000;
+  box-shadow: 5px -2px 150px #000000;
+}
+.Bag-pills-container-content{
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  background-color: #000000e6;
+ 
+}
+.Bag-pills-container-content-top{
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+.Bag-pills-container-content-top h1{
+ font-size: 4rem;
+}
+.Bag-pills-container-content-top img{
+  width: 5rem;
+  height: 5rem;
+}
+.Bag-pills-container-content{
+  width: 40rem;
+}
+.Bag-pills-container-content ul li{
+ font-size: 1.5rem;
+ text-decoration: none;
+ color: #ffffff;
+ list-style-type: none;
+ padding:  .6rem ;
+}
+.Bag-pills-container-content a{
+  font-size: 2rem;
+  margin: 2rem 0;
+  padding: .5rem 2rem;
+  border: 2px solid #04fc08;
+  cursor: pointer;
+}
+
+.Bag-pills-container-content a:active {
+  background-color: #3e8e41;
+  box-shadow: 0 5px #666;
+  transform: translateY(4px);
+}
+#BTPCContent{
+  border-radius: 2rem;
+  margin: 0  0 0 80rem;
+  padding: 5rem;
+  
+}
+#BTHPCContent{
+  border-radius: 2rem;
+  margin: 0  0 0 80rem;
+  padding: 5rem;
+}
+#BFPCContent{
+  border-radius: 2rem;
+  margin: 0 80rem 0 0 ;
+  padding: 5rem;
+}
+/*-------- Pop-up Section -----*/
+.popup {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #04fc08;
+  padding: 40px;
+  border: 2px solid #000000;
+  border-radius: 10px;
+  z-index: 9999;
+}
+.popup h2{
+  font-size: 2rem;
+  font-weight: 600;
+}
+.overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 9998;
+}
+.popup-btn-container{
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+/*-------- Contact Section -----*/
+.Mobile-Contact{
+  margin: 8rem 0;
+}
+
+.Mobile-contact-text-Container{
+  display: flex;
+  font-size: 1.5rem;
+  text-align: justify;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 5rem 1rem 3rem 1rem;
+}
+@keyframes stretchAnimation {
+  from { width: 0px; background-color: transparent; }
+  to { width: 300px; background-color: #04fc08; }
+}
+ /* Define the CSS for the button */
+ .btn {
+  width: 300px;
+  margin: 2rem 0;
+  font-size: 2.5rem;
+  padding: .5rem 2rem;
+  color: #000000;
+  background-color: #04fc08;
+  border-radius: 5px;
+  cursor: pointer;
+  border: none;
+  box-shadow: rgb(0, 0, 0) 1px 0 10px;
+}
+/* Change background color on hover */
+.btn:hover {
+  color: #ffffff;
+  background-color:#325401;
+}
+/* Change background color when active */
+.btn.active {
+  animation-name: stretchAnimation;
+  animation-duration: 5s;
+  animation-fill-mode: backwards;
+}
+/* Define some basic styles for demonstration */
+.content {
+  height: 20px; /* Add enough height to allow scrolling */
+}
+#MTBch1{
+  color: #ffffff;
+  font-size: 3rem;
+  margin: -6rem 0 0 2rem;
+}
+.Mobile-Contact-block .Mobile-Contact-block-img img{
+  width: 30rem;
+  transform: rotate(-12.9deg);
+}
+.Mobile-contact-text-Container p{
+  width: 30rem;
+  font-size: 1.8rem;
+  margin: 0 3rem; 
+}
+.Mobile-Responsabilidad-text-Container{
+  display: flex;
+  flex-direction: row;
+  font-size: 1rem;
+  text-align: justify;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 1rem 1rem 3rem 1rem;
+}
+.Mobile-Contact-block{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 6rem 0 0 0;
+  
+
+}
+
+
+/*-------- Responsabilidad Section -----*/
+#E-Title-DDR-b{
+  font-size: 1.5rem;
+  margin: -1rem 150px 0 0 ;
+}
+#MRTC-R {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin: 3rem 0;
+  gap: 4rem;
+}
+#MRTC-R p{
+  font-size: 1.5rem;
+  width: 40rem;
+}
+#MRTC-R img{
+  width: 10rem;
+  margin: 0;
+}
+#logoblack{
+  width: 3px;
+}
+/*-------- Footer Section -----*/
+footer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #191919;
+  padding: 3rem 0;
+}
+.footer-Contact-Info{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  color: #ffffff;
+  margin: 1.5rem;
+}
+.footer-Contact-Info-icons{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background-color: #31540187;
+  padding: 1rem 1rem;
+}
+.footer-Contact-Info-icons:hover {
+  background-color: #315401;
+}
+.footer-Contact-Info-icons a{
+ font-size: 1.2rem;
+}
+.footer-Contact-Info-icons .fa-solid{
+ font-size: 2rem;
+ border: 2px solid #04fc08;
+ border-radius: 50%;
+ padding: 1rem;
+}
+.Mobile-middle-footer-content{
+  display: none;
+}
+.footer-nav-center{
+  display: flex;
+  flex-direction: column;
+  margin: 1rem 0;
+  gap:1rem ;
+}
+.footer-nav-center-block-span{
+  color: #ffffff;
+}
+.footer-nav-center-left{
+  display: flex;
+  gap: 3rem;
+ 
+
+}
+.footer-nav-center-right{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+}
+.footer-nav-center-right input{
+  height: 3rem;
+  width: 20rem;
+}
+.footer-nav-center-right button{
+  font-size: 1.5rem;
+  padding: .6rem 2rem;
+}
+.footer-nav-center-block-span{
+  font-size: 1.7rem;
+}
+.footer-nav-center-Content ul li{
+  color: #315401;
+  list-style-type: none;
+  font-size: 1.5rem;
+}
+.input-block{
+  display: flex;
+  
+}
+.email-input{
+  color: #ffffff;
+  font-size: 1.5rem;
+}
+.footer-nav-center-right-top button{
+  background-color: #04fc08;
+  
+}
+.footer-logo img{
+  width: 35rem;
+}
+.Line{
+  width: 50%;
+  height: 3px;
+  background-color: #04fc08;
+
+}
+.footer-nav-bottom{
+  display: flex;
+  justify-content: space-evenly;
+  margin: 2rem 0 0 0;
+ 
+}
+.Copyright-block span{
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+.footer-nav-Social-Media a{
+  font-size: 2rem;
+  background-color: #315401;
+  padding: .5rem;
+  margin: 0 .5rem;
+  border-radius: 100%;
+}
+}
+@media(max-width:1280px){
+   /*-------- Newsletter  ------*/
+#modal-close-btn{
+  position: absolute;
+  margin: 5rem 0 0 -23rem;
+  font-size: 2rem;
+  color: #315401;
+}
+.des{
+  color: #04fc08;
+  font-size: 1rem;
+}
+.newsletter-popup{
+  display: flex;
+  flex-direction:row-reverse;
+  justify-content: center;
+  position: fixed;
+  right: 0;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  border-radius: 5px;
+  box-shadow: 0px 0px 6px 2px #000000;
+  background-color: #315401e0;
+  color: #ffffff;
+}
+.newsletter-popup-left{
+  width: 80%;
+  background-color: #1c1c1c;
+  padding: 2rem 2rem;
+  border-radius: 25px;
+}
+.LogoIcon{
+  display: flex;
+  justify-content: center;
+}
+.LogoIcon img{
+  width: 7rem;
+
+}
+.newsletter-popup-content{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem;
+}
+.newsletter-popup-text h1{
+  font-size: 1.2rem;
+}
+.newsletter-popup-text p{
+  font-size: 1rem;
+  text-align: justify;
+}
+.form{
+  display: flex;
+  
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 0;
+}
+.form-inputs-block{
+ display: flex;
+ flex-direction: row;
+ gap: 1rem;
+ margin: 1rem 0;
+}
+.form-inputs{
+  display: flex;
+
+  gap: 1rem;
+}
+.form-inputs label{
+ font-size: 1.3rem;
+}
+.form-inputs-block input{
+  color: #04fc08;
+  font-size: 1.5rem;
+  padding:0;
+  background-color: #000000b6;
+  
+  border: none;
+}
+.modal-btn{
+  font-size: 1.5rem;
+  border: none;
+  padding: .2rem 1rem;
+  background-color: #04fc08;
+}
+.modal-choice-btns{
+  display: flex;
+  gap: 2rem;
+}
+.newsletter-popup-Img img{
+ display: none;
+
+}
+
+
+
+  .nLogo img{
+    width: 4rem;
+  }
+  /*-------- About-Us Section -----*/
+  .About-Us{
+    margin: 10rem 0;
+  }
+  .triangle-Right  img{
+    width: 40rem;
+    height: 10rem;
+  }
+  .mAu-Title h1{
+    width: 10em;
+    font-size: 2em;
+    margin: -2em 0 0 0;
+  }
+  .Au-text-Container p{
+    width: 13em;
+    font-size: 1.5rem;
+    padding: 5.5rem 5rem;
+  }
+  /*-------- Mobile-Benefits-Btns-1-Section -----*/
+  .Benefits-Btn-Container h1{
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 2.3rem ;
+    background-color: #315401a6;
+  }
+  .Mobile-Benefits-Btn-MDLEDC-content-Img img{
+    width: 8rem;
+  }
+  .Mobile-Benefits-Btn-MDLEDC-content-P{
+    font-size: 1.5rem;
+  }
+  /*-------- Mobile-Benefits-Btns-2-Section -----*/
+  .Benefits-Btn2-Container h1{
+    padding: 1.5rem;
+    font-size: 2.3rem ;
+  }
+  .Mobile-Benefits-Btn-RDE-content-Img img{
+    width: 10rem;
+  }
+  .Mobile-Benefits-Btn-RDE-content-P p{
+    font-size: 1.8rem;
+  }
+  /*-------- Mobile-Benefits-Btns-3-Section -----*/
+  .Benefits-Btn3-Container h1{
+    padding: 1.5rem;
+    font-size: 2.3rem;
+  }
+  .Mobile-Benefits-Btn-MDM-content img{
+   width: 6rem;
+   height: 7rem;
+   padding: 1rem 0;
+  }
+  .Mobile-Benefits-Btn-MDM-content{
+   display: none;
+   flex-direction: row;
+   align-items: center;
+   justify-content: center;
+   margin: 0 5rem;
+  }
+  .Mobile-Benefits-Btn-MDM-content-Img img{
+    width: 10rem;
+    height: 10rem;
+  }
+  .Mobile-Benefits-Btn-MDM-content-P p{
+    font-size: 1.8rem;
+  }
+  /*-------- Mobile-Benefits-Btns-4-Section -----*/
+
+
+  .Benefits-Btn4-Container h1{
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 2.3rem ;
+  }
+  .Benefits-Btn4-Container h1{
+   padding: 1rem 0;
+   background-color: #315401a6;
+  }
+  .Mobile-Benefits-Btn-ADLPDM-content-Img img{
+    width: 10rem;
+    height: 10rem;
+  }
+  .Mobile-Benefits-Btn-ADLPDM-content-P p{
+    font-size: 1.8rem;
+  }
+  /*-------- Our Promis Section -----*/
+   #triangle-Right-NP {
+    display: flex;
+    justify-content: right;
+    margin: 12rem 0 0 0;
+  }
+  .NP-Title{
+    display: flex;
+    justify-content: right;
+    margin-right: -4rem ;
+  }
+  .NP-Title h1{
+    width: 10em;
+    font-size: 4em;
+    font-weight: 600;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    color: #ffffff;
+    margin: -2em 0 0 0;
+  }
+  .Mobile-NP-text-Container {
+    padding: 5rem 3rem ;
+    background-color: #7C7C7C;
+  }
+  .Mobile-NP-text-Container p{
+    font-size: 1.5rem;
+  }
+  .Mobile-NP-Badge-Container img{
+    width: 15rem;
+    height: 8rem;  
+  }
+  .Mobile-Our-Promis-NP-Img img{
+    width:30rem;
+  }
+  /*-------- Buy Now Section -----*/
+  .Mobile-Buy-Now{
+    margin: 3rem 0;
+  }
+  .triangle-left img{
+    width: 30rem;
+    height: 10rem;
+    margin: 5em 0 0 0;
+  }
+  .Mobile-BN-text-Container{
+    display: flex;
+    font-size: 1.5rem;
+    text-align: justify;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 5rem 1rem 2rem 1Rem;
+  }
+  .E-Title{
+    display: flex;
+    justify-content: right;
+  }
+  .E-Title h1{
+    width: 5em;
+    font-size: 3em;
+    margin: -1.5em 0 0 0;
+  }
+  .logoTittle h1{
+    font-size: 2rem;
+    background-color: #315401;
+    padding: 1rem;
+    border-radius: 2rem;
+  }
+  .Mobile-BN-text-Container{
+    gap: 2rem;
+  }
+  .Mobile-BN-text-Container p{
+    font-size: 1.8rem;
+    margin:0 ;
+  }
+  .logoTag{
+    width: 10rem;
+    margin: 4rem ;
+  }
+  .Mobile-Buy-Now-Block{
+    margin: 6rem 2rem  0 2rem ;
+  }
+  .Mobile-Buy-Now-Block-content-img img{
+    width: 30rem;
+  }
+  
+
+
+
+  /*-------- Choose Section -----*/
+  .web-Mobile-Choose{
+    display: none;
+  }
+  .parent-div{
+    display: block;
+    margin:10rem 10%;
+  }
+  .child-div{
+    width: 50rem;
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    transform: rotate(20deg);
+  }
+  .Hidden-child-div{
+    gap: 1rem;
+    display: flex;
+    flex-direction:column;
+  }
+  .Title-banner-icon-child-div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+  }
+  .title-icon-child-div-img img{
+    width: 3.5rem;
+  }
+  .bagAnimation{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .bagAnimation img{
+    width: 10rem;
+  }
+  .Title-Btn-child-div h1{
+    font-size: 2rem;
+    font-weight: 600;
+  }
+  .Hidden-child-div{
+    display: none;
+  }
+  .child-div ul{
+    color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    list-style-type: none;
+    font-size: 1rem;
+    gap: 1rem;
+  }
+  .Btn-child-div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+  }
+  .Btn-child-div-contianer{
+    padding: .5rem 6.55rem;
+    color: #ffffff;
+    background-color: #000000;
+  }
+  /*-------- Mobile-Choose-Block-One -----*/
+  #twoPastillas {
+    background-color: #04fc08;
+  }
+  #Hidden-child-div-one{
+    padding: 0 3rem 4rem 3rem;
+    margin-bottom: -2rem;
+    background: rgb(4,252,8);
+    background: linear-gradient(162deg, rgba(4,252,8,1) 37%, rgba(0,0,0,1) 68%);
+  }
+ /*-------- Mobile-Choose-Block-Two -----*/
+  #threePastillas{
+    color: #ffffff;
+    background-color: #325401;
+  }
+  #Hidden-child-div-Two{
+    padding: 0 3rem 4rem 3rem;
+    margin-bottom: -2rem;
+    background: rgb(50,84,1);
+    background: linear-gradient(207deg, rgba(50,84,1,1) 37%, rgba(0,0,0,1) 68%);
+  }
+ /*-------- Mobile-Choose-Block-Three -----*/
+  #fourPastillas{
+    color: #ffffff;
+    background-color: #000000;
+  }
+  #Hidden-child-div-Three{
+    padding: 0 3rem 4rem 3rem;
+    margin-bottom: -2rem;
+    background: rgb(4,252,8);
+    background: linear-gradient(162deg, rgb(6, 6, 6) 37%, #B6B6B6 68%);
+  }
+/*-------- Our Promis Section -----*/
+  #triangle-Right-NP {
+    display: flex;
+    justify-content: right;
+    margin: 12rem 0 0 0;
+  }
+  .Mobile-Our-Promis  .NP-Title{
+      margin: -10rem 300px 2rem 0 ;
+  }
+  .NP-Title h1{
+    width: 1em;
+    font-size: 3em;
+    font-weight: 600;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    color: #ffffff;
+    margin:  0 ;
+  }
+  .Mobile-NP-text-Container {
+    padding: 2rem 0;
+    background-color: #7C7C7C;
+  }
+  .Mobile-NP-text-Container p{
+    margin: 0 4rem;
+    font-size: 1.8rem;
+    text-align: justify;
+  }
+  .Mobile-NP-Block{
+    width: 100%;
+    display:flex ;
+    flex-direction: column;
+    gap:1rem;
+  }
+  .Mobile-NP-Badge-Container{
+    display: flex;
+    justify-content: center;
+  }
+  .Mobile-NP-Badge-Container img{
+    width: 15rem;
+    height: 7rem; 
+  }
+  .Mobile-Our-Promis-NP-Img{
+    display: none;
+  }
+  /*-------- Pop-up Section -----*/
+  .popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #04fc08;
+    padding: 40px;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    z-index: 9999;
+  }
+  .popup h2{
+    font-size: 2rem;
+    font-weight: 600;
+  }
+  .overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 9998;
+  }
+  .popup-btn-container{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin: 2rem 0;
+  }
+  /*-------- Contact Section -----*/
+  .Mobile-Contact{
+    margin: 8rem 0;
+  }
+  .Mobile-contact-text-Container{
+    display: flex;
+    font-size: 1.5rem;
+    text-align: justify;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 5rem 1rem 3rem 1rem;
+  }
+  @keyframes stretchAnimation {
+    from { width: 0px; background-color: transparent; }
+    to { width: 300px; background-color: #04fc08; }
+  }
+   /* Define the CSS for the button */
+   .btn {
+    width: 300px;
+    margin: 2rem 0;
+    font-size: 2.5rem;
+    padding: .5rem 2rem;
+    color: #000000;
+    background-color: #04fc08;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    box-shadow: rgb(0, 0, 0) 1px 0 10px;
+  }
+  /* Change background color on hover */
+  .btn:hover {
+    color: #ffffff;
+    background-color:#325401;
+  }
+  /* Change background color when active */
+  .btn.active {
+    animation-name: stretchAnimation;
+    animation-duration: 5s;
+    animation-fill-mode: backwards;
+  }
+  /* Define some basic styles for demonstration */
+  .content {
+    height: 20px; /* Add enough height to allow scrolling */
+  }
+  #MTBch1{
+    color: #ffffff;
+    font-size: 5rem;
+    margin: -12rem 0 0 2rem;
+  }
+  .Mobile-Contact-block .Mobile-Contact-block-img img{
+    width: 25rem;
+    transform: rotate(-12.9deg);
+  }
+  .Mobile-contact-text-Container p{
+    width: 30rem;
+    font-size: 1.8rem;
+    margin: 0 3rem; 
+  }
+  .Mobile-Responsabilidad-text-Container{
+    display: flex;
+    flex-direction: row;
+    font-size: 1rem;
+    text-align: justify;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 1rem 3rem 1rem;
+  }
+  .Mobile-Contact-block{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 6rem 0 0 0;
+  }
+  /*-------- Responsabilidad Section -----*/
+  .Mobile-Responsabilidad .E-Title h1{
+    font-size: 5rem;
+    margin: -9rem  10rem 0 0;
+  }
+  #E-Title-DDR-b{
+    font-size: 1.6rem;
+    margin: -1rem 150px 0 0 ;
+  }
+  #MRTC-R {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 3rem;
+  }
+  #MRTC-R p{
+    font-size: 1.8rem;
+    width: 30rem;
+  }
+  #MRTC-R img{
+    width: 18rem;
+    margin:0 3rem;
+  }
+  
+  /*-------- Footer Section -----*/
+  footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #191919;
+    padding: 3rem 0;
+  }
+  .footer-Contact-Info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    color: #ffffff;
+    margin: 1.5rem;
+  }
+  .footer-Contact-Info-icons{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    background-color: #31540187;
+    padding: 1rem 1rem;
+  }
+  .footer-Contact-Info-icons:hover {
+    background-color: #315401;
+  }
+  .footer-Contact-Info-icons a{
+   font-size: 1.2rem;
+  }
+  .footer-Contact-Info-icons .fa-solid{
+   font-size: 2rem;
+   border: 2px solid #04fc08;
+   border-radius: 50%;
+   padding: 1rem;
+  }
+  .Mobile-middle-footer-content{
+    display: none;
+  }
+  .footer-nav-center{
+    display: flex;
+    flex-direction: column;
+    margin: 1rem 0;
+    gap:1rem ;
+  }
+  .footer-nav-center-block-span{
+    color: #ffffff;
+  }
+  .footer-nav-center-left{
+    display: flex;
+    gap: 3rem;
+   
+  
+  }
+  .footer-nav-center-right{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+  }
+  .footer-nav-center-right input{
+    height: 3rem;
+    width: 20rem;
+  }
+  .footer-nav-center-right button{
+    font-size: 1.5rem;
+    padding: .6rem 2rem;
+  }
+  .footer-nav-center-block-span{
+    font-size: 1.7rem;
+  }
+  .footer-nav-center-Content ul li{
+    color: #315401;
+    list-style-type: none;
+    font-size: 1.5rem;
+  }
+  .input-block{
+    display: flex;
+    
+  }
+  .email-input{
+    color: #ffffff;
+    font-size: 1.5rem;
+  }
+  .footer-nav-center-right-top button{
+    background-color: #04fc08;
+    
+  }
+  .footer-logo img{
+    width: 35rem;
+  }
+  .Line{
+    width: 50%;
+    height: 3px;
+    background-color: #04fc08;
+  
+  }
+  .footer-nav-bottom{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 2rem 0 0 0;
+   
+  }
+  .Copyright-block span{
+    font-size: 1.5rem;
+    color: #ffffff;
+  }
+  .footer-nav-Social-Media a{
+    font-size: 2rem;
+    background-color: #315401;
+    padding: .5rem;
+    margin: 0 .5rem;
+    border-radius: 100%;
+  }
+}
+@media(max-width:810px){
+   /*-------- Newsletter  ------*/
+#modal-close-btn{
+  position: absolute;
+  margin: 5rem 0 0 -23rem;
+  font-size: 2rem;
+  color: #315401;
+}
+.des{
+  color: #04fc08;
+  font-size: 1rem;
+}
+.newsletter-popup{
+  display: flex;
+  flex-direction:row-reverse;
+  justify-content: center;
+  position: fixed;
+  right: 0;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  border-radius: 5px;
+  box-shadow: 0px 0px 6px 2px #000000;
+  background-color: #315401e0;
+  color: #ffffff;
+}
+.newsletter-popup-left{
+  width: 80%;
+  background-color: #1c1c1c;
+  padding: 2rem 2rem;
+  border-radius: 25px;
+}
+.LogoIcon{
+  display: flex;
+  justify-content: center;
+}
+.LogoIcon img{
+  width: 7rem;
+
+}
+.newsletter-popup-content{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem;
+}
+.newsletter-popup-text h1{
+  font-size: 2rem;
+}
+.newsletter-popup-text p{
+  font-size: 1.2rem;
+  text-align: justify;
+}
+.form{
+  display: flex;
+  
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 0;
+}
+.form-inputs-block{
+ display: flex;
+ flex-direction: row;
+ gap: 1rem;
+ margin: 1rem 0;
+}
+.form-inputs{
+  display: flex;
+
+  gap: 1rem;
+}
+.form-inputs label{
+ font-size: 1.3rem;
+}
+.form-inputs-block input{
+  color: #04fc08;
+  font-size: 1.5rem;
+  padding:0;
+  background-color: #000000b6;
+  
+  border: none;
+}
+.modal-btn{
+  font-size: 1.5rem;
+  border: none;
+  padding: .2rem 1rem;
+  background-color: #04fc08;
+}
+.modal-choice-btns{
+  display: flex;
+  gap: 2rem;
+}
+.newsletter-popup-Img img{
+ display: none;
+
+}
+  .nLogo img{
+    width: 4rem;
+  }
+    /*-------- Hero Section -----*/
+  .Mobile-Hero-text-Container{
+    width: 30rem;
+    background-color: #04fc08;
+  }
+  .Mobile-Hero-text-Container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem 2rem;
+
+  }
+  .Mobile-Hero-text-Container h2{
+    font-size:25px;
+  }
+  .Mobile-Hero-text-Container h1{
+    margin: 1em 0;
+    font-size: 35px;
+    font-weight: 1000;
+  }
+  .Mobile-Hero-Btn-Container{
+    width: 325px;
+    height: 42px;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: -1.1em 0 0 4em;
+    padding: 1rem ;
+    color: #ffffff;
+    background-color: black;
+
+  }
+  /*-------- About-Us Section -----*/
+  .About-Us{
+    margin: 10rem 0;
+  }
+  .triangle-Right  img{
+    width: 40rem;
+    height: 10rem;
+  }
+  .mAu-Title h1{
+    width: 10em;
+    font-size: 3rem;
+    margin: -2em 0 0 0;
+    text-shadow: 2px 2px #000000;
+  }
+  .Au-text-Container p{
+    width: 11em;
+    font-size: 1.5rem;
+    padding: 8rem 3rem;
+  }
+  /*-------- Mobile-Benefits-Btns-1-Section -----*/
+  .btn-Block-container{
+    display: flex;
+    flex-direction:column;
+    margin: 10rem 0 0 0;
+  }
+  .Benefits-Btn-Container{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: 10rem 0 ;
+    background-image: url("Images/Img/Km.webp");
+    background-attachment: scroll;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+  }
+  .Benefits-Btn-Container h1{
+    text-align: center;
+    padding:1.5rem;
+    font-size: 2.5rem ;
+    background-color: #315401a6;
+  }
+  .Mobile-Benefits-Btn-MDLEDC-content{
+    flex-direction: column;
+  }
+  .Mobile-Benefits-Btn-MDLEDC-content-Img img{
+    width: 8rem;
+  }
+  .Mobile-Benefits-Btn-MDLEDC-content-P{
+    width: 30rem;
+    font-size: 1.8rem;
+  }
+  #Mobile-Benefits-Btn-MDLEDC{
+    margin: -10rem 0 -17rem 0;
+  }
+  /*-------- Mobile-Benefits-Btns-2-Section -----*/
+  .Benefits-Btn2-Container{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: 10rem 0 ;
+    background-image: url("Images/Img/gas.webp");
+    background-attachment: scroll;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .Benefits-Btn2-Container h1{
+    text-align: center;
+    padding: 2rem;
+    font-size: 2.5rem;
+    background-color: #315401a6;
+  }
+  .Mobile-Benefits-Btn-RDE-content{
+    
+    flex-direction: column;
+  }
+  .Mobile-Benefits-Btn-RDE-content-Img img{
+    width: 10rem;
+  }
+  .Mobile-Benefits-Btn-RDE-content-P p{
+    width: 30rem;
+    font-size: 1.8rem;
+  }
+  #Mobile-Benefits-Btn-RDE{
+    margin: 0 0 -17rem 0;
+  }
+  /*-------- Mobile-Benefits-Btns-3-Section -----*/
+  .Benefits-Btn3-Container{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: 10rem 0 ;
+    background-image: url("Images/Img/Fix.webp");
+    background-attachment: scroll;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+   }
+  .Benefits-Btn3-Container h1{
+    text-align: center;
+    padding: 2rem;
+    font-size: 2.5rem;
+    background-color: #315401a6;
+  }
+  .Mobile-Benefits-Btn-MDM-content img{
+   width: 6rem;
+   height: 7rem;
+   padding: 1rem 0;
+  }
+  .Mobile-Benefits-Btn-MDM-content{
+   display: none;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   margin: 0 5rem;
+  }
+  .Mobile-Benefits-Btn-MDM-content-Img img{
+    width: 10rem;
+    height: 10rem;
+  }
+  .Mobile-Benefits-Btn-MDM-content-P p{
+    width: 30rem;
+    font-size: 1.8rem;
+  }
+  #Mobile-Benefits-Btn-MDM{
+    margin: 0 0 -17rem 0;
+  }
+  /*-------- Mobile-Benefits-Btns-4-Section -----*/
+  .Benefits-Btn4-Container{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: 10rem 0 ;
+    background-image: url("Images/Img/Power.webp");
+    background-attachment: scroll;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+   
+   
+   }
+  .Benefits-Btn4-Container h1{
+   text-align: center;
+   padding: 1rem 0;
+   font-size: 2.5rem;
+   background-color: #315401a6;
+  }
+  .Mobile-Benefits-Btn-ADLPDM-content{
+    flex-direction: column;
+  }
+  .Mobile-Benefits-Btn-ADLPDM-content-Img img{
+    width: 10rem;
+    height: 10rem;
+  }
+  .Mobile-Benefits-Btn-ADLPDM-content-P p{
+    width: 30rem;
+    font-size: 1.8rem;
+  }
+  /*-------- Our Promis Section -----*/
+   #triangle-Right-NP {
+    display: flex;
+    justify-content: right;
+    margin: 12rem 0 0 0;
+  }
+  .NP-Title{
+    display: flex;
+    justify-content: right;
+    margin-right: -4rem ;
+  }
+  .NP-Title h1{
+    width: 10em;
+    font-size: 4em;
+    font-weight: 600;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    color: #ffffff;
+    margin: -2em 0 0 0;
+  }
+  .Mobile-NP-text-Container {
+    padding: 5rem 3rem ;
+    background-color: #7C7C7C;
+  }
+  .Mobile-NP-text-Container p{
+    font-size: 1.5rem;
+  }
+  .Mobile-NP-Badge-Container img{
+    width: 15rem;
+    height: 8rem;  
+  }
+  .Mobile-Our-Promis-NP-Img img{
+    width:30rem;
+  }
+  /*-------- Buy Now Section -----*/
+  .Mobile-Buy-Now{
+    margin: 3rem 0;
+  }
+  .triangle-left img{
+    width: 30rem;
+    height: 10rem;
+    margin: 5em 0 0 0;
+  }
+  .Mobile-BN-text-Container{
+    display: flex;
+    font-size: 1.5rem;
+    text-align: justify;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 5rem 1rem 2rem 1Rem;
+  }
+  .E-Title{
+    display: flex;
+    justify-content: right;
+  }
+  .E-Title h1{
+    width: 5em;
+    font-size: 3em;
+    margin: -1.5em 0 0 0;
+  }
+  .logoTittle h1{
+    font-size: 2rem;
+  }
+  .Mobile-BN-text-Container{
+    gap: 2rem;
+  }
+  .Mobile-BN-text-Container p{
+    font-size: 1.8rem;
+    margin:0 ;
+  }
+  .logoTag{
+    width: 6rem;
+  }
+  .Mobile-Buy-Now-Block{
+    display: flex;
+    flex-direction: column;
+    margin: 6rem 2rem  0 2rem ;
+  }
+  .Mobile-Buy-Now-Block-content-img img{
+    width: 30rem;
+    padding: 2rem;
+  }
+  /*-------- Choose Section -----*/
+  .parent-div{
+   
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .child-div{
+    width: 25rem;
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    padding: 1.8rem;
+    transform: rotate(20deg);
+  }
+  .Mobile-Choose .E-Title h1{
+    display: flex;
+    justify-content: right;
+    color: #ffffff;
+    font-size: 1rem;
+    margin-right: 2rem;
+    text-shadow: 2px 2px #000000;
+  }
+  .Hidden-child-div{
+    gap: 1rem;
+    display: flex;
+    flex-direction: column;
+  }
+  .Title-banner-icon-child-div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+  }
+  .title-icon-child-div-img img{
+    width: 3.5rem;
+  }
+  .bagAnimation{
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  }
+  .bagAnimation img{
+    width: 10rem;
+  }
+  .Title-Btn-child-div h1{
+    font-size: 2rem;
+    font-weight: 600;
+  }
+  .Hidden-child-div{
+    display: none;
+  }
+  .child-div ul{
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    list-style-type: none;
+    font-size: 1rem;
+    gap: 1rem;
+  }
+  .Btn-child-div-contianer{
+    padding: .5rem 6.55rem;
+    color: #ffffff;
+    background-color: #000000;
+  }
+  /*-------- Mobile-Choose-Block-One -----*/
+  #twoPastillas {
+    background-color: #04fc08;
+  }
+  #Hidden-child-div-one{
+    padding: 0 3rem 4rem 3rem;
+    margin-bottom: -2rem;
+    background: rgb(4,252,8);
+    background: linear-gradient(162deg, rgba(4,252,8,1) 37%, rgba(0,0,0,1) 68%);
+  }
+ /*-------- Mobile-Choose-Block-Two -----*/
+  #threePastillas{
+    color: #ffffff;
+    background-color: #325401;
+  }
+  #Hidden-child-div-Two{
+    padding: 0 3rem 4rem 3rem;
+    margin-bottom: -2rem;
+    background: rgb(50,84,1);
+    background: linear-gradient(207deg, rgba(50,84,1,1) 37%, rgba(0,0,0,1) 68%);
+  }
+ /*-------- Mobile-Choose-Block-Three -----*/
+  #fourPastillas{
+    color: #ffffff;
+    background-color: #000000;
+  }
+  #Hidden-child-div-Three{
+    padding: 0 3rem 4rem 3rem;
+    margin-bottom: -2rem;
+    background: rgb(4,252,8);
+    background: linear-gradient(162deg, rgb(6, 6, 6) 37%, #B6B6B6 68%);
+  }
+/*-------- Our Promis Section -----*/
+  #triangle-Right-NP {
+    display: flex;
+    justify-content: right;
+    margin: 12rem 0 0 0;
+  }
+  .Mobile-Our-Promis  .NP-Title{
+      margin: -10rem 300px 2rem 0 ;
+  }
+  .NP-Title h1{
+    width: 1em;
+    font-size: 3em;
+    font-weight: 600;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    color: #ffffff;
+    margin:  0 ;
+  }
+  .Mobile-NP-text-Container {
+    padding: 2rem 0;
+    background-color: #7C7C7C;
+  }
+  .Mobile-NP-text-Container p{
+    margin: 0 4rem;
+    font-size: 1.8rem;
+    text-align: justify;
+  }
+  .Mobile-NP-Block{
+    width: 100%;
+    display:flex ;
+    flex-direction: column;
+    gap:1rem;
+  }
+  .Mobile-NP-Badge-Container{
+    display: flex;
+    justify-content: center;
+  }
+  .Mobile-NP-Badge-Container img{
+    width: 15rem;
+    height: 7rem; 
+  }
+  .Mobile-Our-Promis-NP-Img{
+    display: none;
+  }
+  /*-------- Pop-up Section -----*/
+  .popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #04fc08;
+    padding: 40px;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    z-index: 9999;
+  }
+  .popup h2{
+    font-size: 2rem;
+    font-weight: 600;
+  }
+  .overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 9998;
+  }
+  .popup-btn-container{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin: 2rem 0;
+  }
+  /*-------- Contact Section -----*/
+  .Mobile-Contact{
+    margin: 8rem 0;
+  }
+  .Mobile-contact-text-Container{
+    display: flex;
+    font-size: 1.5rem;
+    text-align: justify;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 5rem 0 3rem 0;
+  }
+  @keyframes stretchAnimation {
+    from { width: 0px; background-color: transparent; }
+    to { width: 300px; background-color: #04fc08; }
+  }
+   /* Define the CSS for the button */
+   .btn {
+    width: 300px;
+    margin: 2rem 0;
+    font-size: 2.5rem;
+    padding: .5rem 2rem;
+    color: #000000;
+    background-color: #04fc08;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    box-shadow: rgb(0, 0, 0) 1px 0 10px;
+  }
+  /* Change background color on hover */
+  .btn:hover {
+    color: #ffffff;
+    background-color:#325401;
+  }
+  /* Change background color when active */
+  .btn.active {
+    animation-name: stretchAnimation;
+    animation-duration: 5s;
+    animation-fill-mode: backwards;
+  }
+  /* Define some basic styles for demonstration */
+  .content {
+    height: 20px; /* Add enough height to allow scrolling */
+  }
+  #MTBch1{
+    color: #ffffff;
+    font-size: 5rem;
+    margin: -12rem 0 0 2rem;
+  }
+  .Mobile-Contact-block .Mobile-Contact-block-img img{
+    display: none;
+    transform: rotate(-12.9deg);
+  }
+  .Mobile-contact-text-Container p{
+    width: 40rem;
+    font-size: 1.8rem;
+    margin: 0 1rem; 
+  }
+  .Mobile-Responsabilidad-text-Container{
+    display: flex;
+    flex-direction: row;
+    font-size: 1rem;
+    text-align: justify;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 1rem 3rem 1rem;
+  }
+  .Mobile-Contact-block{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 6rem 0 0 0;
+  }
+  /*-------- Responsabilidad Section -----*/
+  .Mobile-Responsabilidad .triangle-Right img{
+    width: 21rem;
+    height: 8rem;
+  }
+  .Mobile-Responsabilidad .E-Title h1{
+    margin: -6rem  4rem 0 0;
+  }
+  #MRTC-R {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+    margin: 3rem  0;
+  }
+  #MRTC-R p{
+    font-size: 1.8rem;
+    width: 40rem;
+    margin: 2rem 0;
+  }
+  #MRTC-R img{
+    width: 20rem;
+    margin: 0;
+  }
+  
+  /*-------- Footer Section -----*/
+  footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #191919;
+    padding: 3rem 0;
+  }
+  .footer-Contact-Info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    color: #ffffff;
+    margin: 1.5rem;
+  }
+  .footer-Contact-Info-icons{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    background-color: #31540187;
+    padding: 1rem 1rem;
+  }
+  .footer-Contact-Info-icons:hover {
+    background-color: #315401;
+  }
+  .footer-Contact-Info-icons a{
+   font-size: 1.2rem;
+  }
+  .footer-Contact-Info-icons .fa-solid{
+   font-size: 2rem;
+   border: 2px solid #04fc08;
+   border-radius: 50%;
+   padding: 1rem;
+  }
+  .Mobile-middle-footer-content{
+    display: none;
+  }
+  .footer-nav-center{
+    display: flex;
+    flex-direction: column;
+    margin: 1rem 0;
+    gap:1rem ;
+  }
+  .footer-nav-center-block-span{
+    color: #ffffff;
+  }
+  .footer-nav-center-left{
+    display: flex;
+    gap: 3rem;
+   
+  
+  }
+  .footer-nav-center-right{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+  }
+  .footer-nav-center-right input{
+    height: 3rem;
+    width: 20rem;
+  }
+  .footer-nav-center-right button{
+    font-size: 1.5rem;
+    padding: .6rem 2rem;
+  }
+  .footer-nav-center-block-span{
+    font-size: 1.7rem;
+  }
+  .footer-nav-center-Content ul li{
+    color: #315401;
+    list-style-type: none;
+    font-size: 1.5rem;
+  }
+  .input-block{
+    display: flex;
+    
+  }
+  .email-input{
+    color: #ffffff;
+    font-size: 1.5rem;
+  }
+  .footer-nav-center-right-top button{
+    background-color: #04fc08;
+    
+  }
+  .footer-logo img{
+    width: 35rem;
+  }
+  .Line{
+    width: 50%;
+    height: 3px;
+    background-color: #04fc08;
+  
+  }
+  .footer-nav-bottom{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 2rem 0 0 0;
+   
+  }
+  .Copyright-block span{
+    font-size: 1.5rem;
+    color: #ffffff;
+  }
+  .footer-nav-Social-Media a{
+    font-size: 2rem;
+    background-color: #315401;
+    padding: .5rem;
+    margin: 0 .5rem;
+    border-radius: 100%;
+  }
+}
+@media(max-width:430px){
+  /*-------- Newsletter  ------*/
+#modal-close-btn{
+ display: none;
+}
+.des{
+  color: #04fc08;
+  font-size: 1rem;
+}
+.newsletter-popup{
+  display: flex;
+  flex-direction:row-reverse;
+  justify-content: center;
+  position: fixed;
+  right: 0;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  border-radius: 5px;
+  box-shadow: 0px 0px 6px 2px #000000;
+  background-color: #315401e0;
+  color: #ffffff;
+}
+.newsletter-popup-left{
+  width: 100%;
+  background-color: #1c1c1c;
+  padding: 1.3rem;
+  border-radius: 25px;
+}
+.LogoIcon{
+  display: flex;
+  justify-content: center;
+}
+.LogoIcon img{
+  width: 7rem;
+
+}
+.newsletter-popup-content{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem;
+}
+.newsletter-popup-text h1{
+  font-size: 1.5rem;
+}
+.newsletter-popup-text p{
+  font-size: 1rem;
+  text-align: justify;
+}
+.form{
+  display: flex;
+  
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 0;
+}
+.form-inputs-block{
+ display: flex;
+ flex-direction: column;
+ gap: 1rem;
+ margin: 1rem 0;
+}
+.form-inputs{
+  display: flex;
+  
+  gap: 1rem;
+}
+.form-inputs label{
+ font-size: 1.3rem;
+}
+.form-inputs-block input{
+  color: #04fc08;
+  font-size: 1.5rem;
+  padding:0;
+  background-color: #000000b6;
+  
+  border: none;
+}
+.modal-btn{
+  font-size: 1.3rem;
+  border: none;
+  padding: .3rem ;
+  background-color: #04fc08;
+}
+.modal-choice-btns{
+  display: flex;
+  gap:2rem;
+}
+.newsletter-popup-Img img{
+ display: none;
+
+}
+
+
+
+
+
+  .nLogo img{
+    width: 4rem;
+  }
+  .nLogo img{
+    width: 4rem;
+  }
+  .navbar-link{
+    display: none;
+  }
+  .Bag-Section{
+    display: none;
+  }
+  .sidenav{
+    display: block;
+  }
+  .Mobiel-Nav-Header-Btn{
+    display: block;
+  }
+  .mobileMenu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .mobileMenu img{
+    width: 6rem;
+    margin:2rem;
+  }
+  .openNav{
+    font-size: 2.5em;
+    margin: 2rem;
+  }
+/*-------- Mobile Sidenav Section -----*/
+  .sidenav {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    background-color: #111;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+  }
+  .sidenav a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #ffffff;
+    display: block;
+    transition: 0.3s;
+    list-style: none;
+  }
+  .sidenav a:hover {
+    color: #f1f1f1;
+  }
+  .sidenav .closebtn {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+  }
+  @media screen and (max-height: 450px) {
+    .sidenav {padding-top: 15px;}
+    .sidenav a {font-size: 18px;}
+  }
+  .Sidenav-icon-Block{
+    display: none;
+    flex-direction: row;
+    gap: 1rem;
+  }
+  .Sidenav-icon-Block .fa-solid {
+    font-size:1.5rem ;
+    display: flex;
+    align-items: center;
+  }
+  .switch {
+    margin: 1rem 2rem;
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+  }
+  .switch input { 
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #7C7C7C;
+    -webkit-transition: .4s;
+    transition: .4s;
+  }
+  .slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: #000000;
+    -webkit-transition: .4s;
+    transition: .4s;
+  }
+  input:checked + .slider {
+    background-color: #5df321;
+  }
+  input:focus + .slider {
+    box-shadow: 0 0 1px #325401;
+  }
+  input:checked + .slider:before {
+    -webkit-transform: translateX(26px);
+    -ms-transform: translateX(26px);
+    transform: translateX(26px);
+  }
+/* Rounded sliders */
+  .slider.round {
+    border-radius: 34px;
+  }
+  .slider.round:before {
+    border-radius: 50%;
+  }
+  /*-------- Mobile Hero Section -----*/
+  .Mobile-Hero-Section{
+    margin: 0 0 15em 0;
+    height: 470px;
+    background-image: url("Images/Img/Driving.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .Mobile-Hero-Container{
+    padding: 5em 0 0 0;
+  }
+  .Mobile-Hero-text-Container{
+    width: 15rem;
+    background-color: #04fc08;
+  }
+  .Mobile-Hero-text-Container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem 1rem;
+
+  }
+  .Mobile-Hero-text-Container h2{
+    font-size:12px;
+  }
+  .Mobile-Hero-text-Container h1{
+    margin: 1em 0;
+    font-size: 25px;
+    font-weight: 1000;
+  }
+  .Mobile-Hero-Btn-Container{
+    width: 225px;
+    height: 42px;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: -1.1em 0 0 1.3rem;
+    padding: 0rem ;
+    color: #ffffff;
+    background-color: black;
+  
+  }
+/*-------- Mobile-About-Us-Section -----*/
+  .Au-text-Container{
+    display: none;
+  }
+  .rightBlock .triangle{
+    width: 300px;
+    height: 120px;
+  }
+  .rightBlock .mAu-Title h1{
+    font-size: 2.5rem;
+    width: 20rem;
+    margin-left:170px ;
+  }
+  .Mobile-Au-text-Container{
+    display: flex;
+    justify-content: center;
+    color: #ffffff;
+    margin: -3em 0 -6em 0;
+    padding: 25em 0 0 0;
+    background-image: url("Images/Img/GasstaionW.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .Mobile-Au-text-Container span{
+    color: #04fc08;
+  }
+  .Mobile-Au-text-Container p{
+    
+    width: 14em;
+    font-size: 1.5rem;
+    text-align: justify;
+    margin: 0px 0 7em 0;
+
+    padding: 0;
+    background-color: none;
+
+  }
+  .Mobile-Au-text-Container{
+    display: flex;
+    justify-content: center;
+    color: #ffffff;
+    margin: -3em 0 -6em 0;
+    padding: 25em 0 0 0;
+    background-image: url("Images/Img/GasstaionW.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .Mobile-Au-text-Container span{
+    color: #04fc08;
+  }
+  .Mobile-Au-text-Container p{
+    
+    width: 14em;
+    font-size: 1.5rem;
+    text-align: justify;
+    margin: 0px 0 7em 0;
+
+    padding: 0;
+    background-color: none;
+
+  }
+/*-------- Mobile-Benefits-Section -----*/
+  .Mobile-Benefits{
+    margin: 0 0 em 0;
+  }
+  .triangle-left img{
+    width: 20rem;
+    height: 6rem;
+    margin: 6em 0 0 0;
+  }
+  .Benefits .Mobile-Title-Benefits h1{
+    font-size: 3em;
+    font-weight: 600;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    color: #ffffff;
+    margin: -2em 0 0 .5em;
+  }
+  .btn-Block-container{
+    display: flex;
+    flex-direction:column;
+    margin: 10rem 0 0 0;
+  }
+  .Benefits-Btn-Container{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin:0;
+    background-image: url("Images/Img/Km.webp");
+    background-attachment: scroll;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .Mobile-Benefits-Btn-Container{
+    margin: -4rem 0;
+  }
+  #Mobile-Benefits-Btn-MDM{
+    margin: -10rem 0 -10rem 0;
+  }
+/*-------- Mobile-Benefits-Btns-1-Section -----*/
+  .Benefits-Btn-Container h1{
+      padding: 2rem;
+      font-size: 2rem ;
+      text-align: center;
+      background-color: #315401a6;
+  }
+  .Mobile-Benefits-Btn-MDLEDC-content{
+    display: none;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    margin: 3rem 0;
+    padding: 1rem 0;
+  }
+  .Mobile-Benefits-Btn-MDLEDC-content-Img img{
+    width: 5rem;
+    height: 6rem;
+    margin: -3rem 1rem 1rem 1rem;
+  }
+  .Mobile-Benefits-Btn-MDLEDC-content-P{
+    width: 22rem;
+    font-size: 1.5rem;
+    margin: 0 1rem;
+    padding: 0 0 0 1rem;
+    text-align: justify;
+  }
+  #Mobile-Benefits-Btn-MDLEDC{
+    margin: 0 0 -8rem 0;
+  }
+/*-------- Mobile-Benefits-Btns-2-Section -----*/
+  .Benefits-Btn2-Container{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: 7rem 0;
+    background-image: url("Images/Img/gas.webp");
+    background-attachment: scroll;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .Benefits-Btn2-Container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .Benefits-Btn2-Container h1{
+    padding: 2rem;
+    font-size: 2rem ;
+    text-align: center;
+    background-color: #315401a6;
+  }
+  .Mobile-Benefits-Btn-RDE-content{
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem ;
+    margin:0 0 8rem 0;
+  }
+  .Mobile-Benefits-Btn-RDE-content-Img img{
+    width: 10rem;
+    margin: -4rem 0 1.5rem 0 ;
+  }
+  .Mobile-Benefits-Btn-RDE-content-P p{
+    width: 22rem;
+    font-size: 1.5rem;
+    margin: 0;
+    padding: 0;
+    text-align: justify;
+  }
+  #Mobile-Benefits-Btn-RDE{
+    margin: 0 0 -5rem 0;
+  }
+/*-------- Mobile-Benefits-Btns-3-Section -----*/
+  .Benefits-Btn3-Container{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: 7rem 0;
+    background-image: url("Images/Img/Fix.webp");
+    background-attachment: scroll;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .Benefits-Btn3-Container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .Benefits-Btn3-Container h1{
+    padding: 2rem;
+    font-size: 2rem ;
+    text-align: center;
+    background-color: #315401a6;
+  }
+  .Mobile-Benefits-Btn-MDM-content{
+    display: none;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    padding: 1rem 0 10rem 0 ;
+  }
+  .Mobile-Benefits-Btn-MDM-content img{
+    width: 7rem;
+    margin: -4rem 0 1.5rem 0 ;
+  }
+  .Mobile-Benefits-Btn-MDM-content{
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 5rem;
+  }
+  .Mobile-Benefits-Btn-MDM-content-Img img{
+    width: 10rem;
+    height: 10rem;
+    margin: -3rem 1rem 1rem 1rem;
+  }
+  .Mobile-Benefits-Btn-MDM-content-P p{
+    width: 22rem;
+    font-size: 1.5rem;
+    margin: 0;
+    padding: 0;
+    text-align: justify;
+  }
+/*-------- Mobile-Benefits-Btns-4-Section -----*/
+  .Benefits-Btn4-Container{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: 7rem 0;
+    background-image: url("Images/Img/Power.webp");
+    background-attachment: scroll;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .Benefits-Btn4-Container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .Benefits-Btn4-Container h1{
+    padding: 2rem;
+    font-size: 2rem ;
+    text-align: center;
+    background-color: #315401a6;
+  }
+  .Benefits-Btn4-Container h1{
+  padding: 1rem 0;
+  background-color: #315401a6;
+  }
+  .Mobile-Benefits-Btn-ADLPDM-content{
+  display: none;
+  }
+  .Mobile-Benefits-Btn-ADLPDM-content img{
+    width: 6rem;
+    height: 7rem;
+    padding: 1rem 0;
+  }
+  .Mobile-Benefits-Btn-ADLPDM-content{
+    display: none;
+    flex-direction: column;
+    align-items: column;
+    justify-content: center;
+    padding: 1rem ;
+  }
+  .Mobile-Benefits-Btn-ADLPDM-content-Img img{
+    width: 7rem;
+    margin: -4rem 0 1rem 0 ;
+  }
+  .Mobile-Benefits-Btn-ADLPDM-content-P p{
+    width: 22rem;
+    font-size: 1.5rem;
+    margin:-2rem 0 6rem 0;
+    padding: 0;
+    text-align: justify;
+  }
+/*-------- Our Promis Section -----*/
+  .Mobile-Our-Promis img{
+    width: 35rem;
+    height: 13rem;
+    padding: 0;
+
+  }
+  .Mobile-Our-Promis .triangle-Right{
+    margin-left: 0px;
+ 
+  }
+  .Mobile-Our-Promis .NP-Title h1{
+    font-size: 3rem;
+    margin:-60px -100px 0 0;
+  }
+  .Mobile-NP-text-Container {
+    padding: 2rem 0;
+    background-color: #7C7C7C;
+  }
+  .Mobile-NP-text-Container p{
+    margin: 0 2rem;
+    font-size: 1.5rem;
+    text-align: justify;
+  }
+  .Mobile-NP-Block{
+    width: 100%;
+    display:flex ;
+    flex-direction: column;
+    gap:1rem;
+  }
+  .Mobile-NP-Badge-Container{
+    display: flex;
+    justify-content: center;
+  }
+  .Mobile-NP-Badge-Container img{
+    width: 15rem;
+    height: 7rem; 
+  }
+  .Mobile-Our-Promis-NP-Img{
+    display: none;
+  }
+  #np-LogoText{
+    width: 11rem;
+    height: 2rem;
+    }
+/*-------- Choose Section -----*/
+  .web-Mobile-Choose{
+    display: none;
+  }
+  #web-E-Title h1{
+    font-size: 3rem;
+  }
+  .parent-div{
+    display: block;
+    margin: .5rem;
+  }
+  .child-div{
+    width: 19.5rem;
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    padding: 1.8rem;
+    transform: rotate(20deg);
+  }
+  .Hidden-child-div{
+    gap: 1rem;
+    display: flex;
+    flex-direction: column;
+  }
+  .Title-banner-icon-child-div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+  }
+  .title-icon-child-div-img img{
+    width: 3.5rem;
+  }
+  .bagAnimation{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .bagAnimation img{
+    width: 10rem;
+  }
+  .Title-Btn-child-div h1{
+    font-size: 2rem;
+    font-weight: 600;
+  }
+  .Hidden-child-div{
+    display: none;
+  }
+  .child-div ul{
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    list-style-type: none;
+    font-size: 1rem;
+    gap: 1rem;
+  }
+  .Btn-child-div-contianer{
+    padding: .5rem 6.55rem;
+    color: #ffffff;
+    background-color: #000000;
+  }
+  /*-------- Mobile-Choose-Block-One -----*/
+  #twoPastillas {
+    background-color: #04fc08;
+  }
+  #Hidden-child-div-one{
+    padding: 0 3rem 4rem 3rem;
+    margin-bottom: -2rem;
+    background: rgb(4,252,8);
+    background: linear-gradient(162deg, rgba(4,252,8,1) 37%, rgba(0,0,0,1) 68%);
+  }
+ /*-------- Mobile-Choose-Block-Two -----*/
+  #threePastillas{
+    color: #ffffff;
+    background-color: #325401;
+  }
+  #Hidden-child-div-Two{
+    padding: 0 3rem 4rem 3rem;
+    margin-bottom: -2rem;
+    background: rgb(50,84,1);
+    background: linear-gradient(207deg, rgba(50,84,1,1) 37%, rgba(0,0,0,1) 68%);
+  }
+ /*-------- Mobile-Choose-Block-Three -----*/
+  #fourPastillas{
+    color: #ffffff;
+    background-color: #000000;
+  }
+  #Hidden-child-div-Three{
+    padding: 0 3rem 4rem 3rem;
+    margin-bottom: -2rem;
+    background: rgb(4,252,8);
+    background: linear-gradient(162deg, rgb(6, 6, 6) 37%, #B6B6B6 68%);
+  }
+/*-------- Buy Now Section -----*/
+  .Mobile-Buy-Now-Block{
+    display: flex;
+    align-items: center;
+    margin: 6rem 2rem  0 2rem ;
+  }
+  .Mobile-Buy-Now-Block-content-img img{
+      display: none;
+  }
+  .Mobile-Buy-Now{
+    margin: 5rem 0;
+  }
+  .Mobile-Buy-Now .Mobile-Title-Benefits h1{
+    font-size: 3em;
+    font-weight: 600;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    color: #ffffff;
+    margin: -2em 0 0 .5em;
+  }
+  .Mobile-Buy-Now-Block-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .Mobile-BN-text-Container{
+    display: flex;
+    font-size: 1rem;
+    text-align: justify;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 0 2rem 0;
+  }
+  .logoTittle{
+    display: flex;
+  justify-content: center;
+  }
+  .logoTittle h1{
+    color: #ffffff;
+    font-size: 1.5rem;
+    text-shadow: 1px 1px 2px black;
+  }
+  .Mobile-BN-text-Container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+  }
+  .Mobile-BN-text-Container p{
+    font-size: 1.5rem;
+    text-align: justify;
+    margin: 0;
+  }
+  .Mobile-BN-Btn-Container-Tags{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:0;
+    
+    padding: 0rem;
+  }
+  .logoTittle h1{
+    padding: 2rem 2.8rem;
+    background-color: #315401bc;
+    border-radius: 20rem;
+    font-size: 1.6em;
+    margin-bottom:-.01rem;
+  }
+  .logoTag{
+    width: 8rem;
+    padding: -2rem;
+  }
+/*-------- Choose Section -----*/
+  .Mobile-Choose .triangle{
+    width: 22rem;
+    height: 8rem;
+ 
+  }
+  .parent-div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin:6rem 0 -6rem 0;
+  }
+  .child-div{
+    width: 19.5rem;
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    padding: 1.8rem;
+    transform: rotate(20deg);
+  }
+  .Hidden-child-div{
+    gap: 1rem;
+    display: flex;
+    flex-direction: column;
+  }
+  .Title-banner-icon-child-div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+  }
+  .title-icon-child-div-img img{
+    width: 3.5rem;
+  }
+  .bagAnimation{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .bagAnimation img{
+    width: 10rem;
+  }
+  .Title-Btn-child-div h1{
+    font-size: 2rem;
+    font-weight: 600;
+  }
+  .Hidden-child-div{
+    display: none;
+  }
+  .child-div ul{
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    list-style-type: none;
+    font-size: 1rem;
+    gap: 1rem;
+  }
+  .Btn-child-div-contianer{
+    padding: .5rem 6.55rem;
+    color: #ffffff;
+    background-color: #000000;
+  }
+/*-------- Contact Section -----*/
+  .Mobile-Contact-block-img{
+    display: none;
+  }
+  .Mobile-contact-text-Container{
+    display: flex;
+    font-size: 1.5rem;
+    text-align: justify;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 5rem 1rem 3rem 1rem;
+  
+  }
+  .Mobile-contact-text-Container p{
+    width: 23rem;
+    margin: -6rem 0 2rem 0;
+  }
+  @keyframes stretchAnimation {
+    from { width: 0px; background-color: transparent; }
+    to { width: 300px; background-color: #04fc08; }
+  }
+  /* Define the CSS for the button */
+  .btn {
+    
+    width: 300px;
+    margin: 2rem 0;
+    font-size: 2.5rem;
+    padding: .5rem 2rem;
+    color: #000000;
+    background-color: #04fc08;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+  box-shadow: rgb(0, 0, 0) 1px 0 10px;
+    
+
+  }
+  /* Change background color on hover */
+  .btn:hover {
+    color: #ffffff;
+    background-color:#325401;
+  }
+  /* Change background color when active */
+  .btn.active {
+    animation-name: stretchAnimation;
+    animation-duration: 5s;
+    animation-fill-mode: backwards;
+  }
+  /* Define some basic styles for demonstration */
+  .content {
+    height: 20px; /* Add enough height to allow scrolling */
+  }
+/*-------- Idea Section -----*/
+  .Mobile-Responsabilidad .triangle-Right img{
+    width: 21rem;
+    height: 8rem;
+  }
+  .Mobile-Responsabilidad .E-Title h1{
+    font-size: 3rem;
+    margin: -6rem  4rem 0 0;
+  }
+  #MRTC-R{
+    display: flex;
+    flex-direction: column-reverse;
+    font-size: 1.5rem;
+    text-align: justify;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 2rem 6rem 2rem;
+  }
+  #MRTC-R p{
+    width: 22rem;
+    font-size: 1.5rem;
+    margin: 1rem ;
+    margin: 0; 
+  }
+  #MRTC-R img{
+   width: 10rem;
+   margin: 2rem;
+  }
+  #MTBch1{
+    color: #ffffff;
+    font-size: 3rem;
+    margin: -5rem 0 0 2rem;
+    text-shadow: 2px 2px #000000;
+  }
+
+
+/*-------- Footer Section -----*/
+  .footer-Contact-Info{
+    display: none;
+  }
+  .footer-nav-center{
+    display: none;
+  }
+  .footer-nav-bottom{
+    display: none;
+  }
+  .Mobile-middle-footer-content{
+    display: flex;
+    flex-direction: column;
+  }
+  footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .line{
+    width: 50%;
+    height: 3px;
+    background-color: #000000;
+  }
+  .Bottom{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 0;
+    gap: 1rem;
+  }
+  .Bottom span{
+    font-size: 1.5rem;
+    color:#ffffff;
+  }
+  .Bottom span:hover{
+    color:#04fc08;
+  }
+  .Footer-Content{
+    display: none;
+    
+    margin: 1rem 0 -2rem 0;
+    
+  }
+  .Footer-Content ul{
+    list-style: none;
+  }
+  .Footer-Content ul li{
+    color: #ffffff;
+    margin: .5rem 0;
+  }
+  .Footer-Content ul li:hover{
+    color: #04fc08;
+  }
+  .Social-Media{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
+  .Social-Media .fa-brands{
+      text-shadow: rgb(0, 0, 0) 1px 0 10px;
+      font-size: 2rem;
+      margin:.8rem 2rem;
+  }
+  .Mobile-footer-logo{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
+  .Mobile-footer-logo img{
+    width: 15rem;
+    margin: 1rem;
+
+  }
+  .mobile-Copyright-block{
+    font-size: .7rem;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: .5rem;
+  }
+}
