@@ -34,6 +34,7 @@
         <nav class="desktop-nav">
             <a href="#servicios">Servicios</a>
             <a href="#nosotros">Nosotros</a>
+            <a href="#Pricing">Precios</a>      
             <a href="#proceso">Cómo trabajamos</a>
             <a href="#faq">Preguntas</a>
             <a href="#contacto">Contacto</a>
@@ -254,7 +255,7 @@
                     Sitios modernos y claros que explican lo que haces
                     y facilitan que tus clientes te contacten.
                 </p>
-                <a href="#contacto">
+                <a href="#"  data-modal="webServiceModal">
                     Más información
                     <i class="fa-solid fa-arrow-right"></i>
                 </a>
@@ -271,7 +272,7 @@
                     que tu sitio tenga más oportunidades de aparecer
                     en los resultados de búsqueda.
                 </p>
-                <a href="#contacto">
+                <a href="#" data-modal="systemsModal">
                     Más información
                     <i class="fa-solid fa-arrow-right"></i>
                 </a>
@@ -287,7 +288,7 @@
                     Páginas enfocadas en una sola acción: que te
                     llamen, te escriban o soliciten una cotización.
                 </p>
-                <a href="#contacto">
+                <a href="#" data-modal="automationModal">
                     Más información
                     <i class="fa-solid fa-arrow-right"></i>
                 </a>
@@ -303,7 +304,7 @@
                     Presencia en línea completa para empresas que
                     necesitan varias secciones y una imagen sólida.
                 </p>
-                <a href="#contacto">
+                <a href="#" data-modal="infrastructureModal">
                     Más información
                     <i class="fa-solid fa-arrow-right"></i>
                 </a>
@@ -320,7 +321,7 @@
                     ofrecer una buena experiencia en todos los
                     dispositivos.
                 </p>
-                <a href="#contacto">
+                <a href="#" data-modal="DesineModal">
                     Más información
                     <i class="fa-solid fa-arrow-right"></i>
                 </a>
@@ -336,11 +337,46 @@
                     Si ya tienes página pero se ve anticuada o no te
                     genera contactos, la renovamos y la optimizamos.
                 </p>
-                <a href="#contacto">
+                <a href="#"  data-modal="reviewaModal">
                     Más información
                     <i class="fa-solid fa-arrow-right"></i>
                 </a>
             </article>
+
+            <!-- WEBSITE SERVICE MODAL -->
+
+            <div class="service-modal" id="serviceModal">
+
+                <div class="service-modal-overlay"></div>
+
+                <div class="service-modal-content">
+
+                    <button class="service-modal-close" aria-label="Cerrar">
+                        &times;
+                    </button>
+
+                    <span class="service-modal-number" id="modalNumber"></span>
+
+                    <h2 id="modalTitle"></h2>
+
+                    <p id="modalDescription"></p>
+
+                    <h4>¿Qué incluye?</h4>
+
+                    <ul id="modalFeatures"></ul>
+
+                    <h4>Ideal para</h4>
+
+                    <p id="modalIdeal"></p>
+
+                    <a  class="service-modal-cta" id="SI_Btn">
+                        Solicitar información
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
 
         </div>
 
@@ -348,6 +384,396 @@
 
 </section>
 
+
+<!-- =========================
+     Pricing
+========================= -->
+
+<section class="pricing" id="Pricing">
+
+    <div class="container">
+
+        <div class="pricing-header">
+
+            <span class="section-label">
+                PLANES Y PRECIOS
+            </span>
+
+            <h2>
+                Tecnología para cada etapa
+                <span>de tu negocio.</span>
+            </h2>
+
+            <p>
+                Desde una presencia digital profesional hasta
+                soluciones empresariales completas. Encuentra
+                el plan adecuado para tu negocio.
+            </p>
+
+        </div>
+
+
+        <div class="pricing-grid">
+
+
+            <!-- MICRO -->
+
+            <div class="pricing-card">
+
+                <div class="pricing-card-top">
+
+                    <span class="pricing-number">01 / <span id="PN1"></span></span>
+
+                    <h3 id="PCH1"></h3>
+
+                    <p>
+                        Lo esencial para comenzar a construir
+                        tu presencia digital.
+                    </p>
+
+                </div>
+
+
+                <div class="pricing-cost">
+
+                    <div class="pricing-cost-item">
+
+                        <span>Pago único</span>
+
+                        <div class="price_block">
+                            <h4 id="Cost1"></h4><small id="Coin1"></small>
+                        </div>
+                        
+                        
+
+                        <p>Configuración inicial</p>
+
+                    </div>
+
+                    <div class="pricing-cost-item">
+
+                        <span>Mensualidad</span>
+
+                        <div class="price_block">
+                            <h4 id="CostM1"></h4><small id="CoinM1"></small>
+                        </div>
+
+                        <p>Servicio mensual</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="pricing-divider"></div>
+
+
+                <span class="pricing-includes">
+                    INCLUYE
+                </span>
+
+                <ul class="pricing-features" id="PF1">
+
+
+                </ul>
+
+
+                <a  class="pricing-button" id="Micro_Btn">
+                    <span id="PB1"></span>
+                  
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+            <!-- PYME -->
+
+            <div class="pricing-card pricing-featured">
+
+                <div class="pricing-card-top">
+                    <span class="pricing-number">02 / <span id="PN2"></span></span>
+
+                    <span class="pricing-tag">
+                        MÁS COMPLETO
+                    </span>
+
+                    <h3 id="PCH2"></h3>
+
+                    <p>
+                        Una solución digital para negocios
+                        que buscan crecer y profesionalizarse.
+                    </p>
+
+                </div>
+
+                <div class="pricing-cost">
+
+                    <div class="pricing-cost-item">
+
+                        <span>Pago único</span>
+
+                        <div class="price_block">
+                            <h4 id="Cost2"></h4><small id="Coin2"></small>
+                        </div>
+                        
+                        <p>Configuración inicial</p>
+
+                    </div>
+
+                    <div class="pricing-cost-item">
+
+                        <span>Mensualidad</span>
+
+                        <div class="price_block">
+                            <h4 id="CostM2"></h4><small id="CoinM2"></small>
+                        </div>
+
+                        <p>Servicio mensual</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="pricing-divider"></div>
+
+
+                <span class="pricing-includes">
+                    TODO LO DE MICRO, MÁS
+                </span>
+
+                <ul class="pricing-features" id="PF2"></ul>
+
+
+                <a  class="pricing-button" id="PYME_Btn">
+
+                    <span id="PB2"></span>
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+            <!-- ENTERPRISE -->
+
+            <div class="pricing-card">
+
+                <div class="pricing-card-top">
+                    <span class="pricing-number">03 / <span id="PN3"></span></span>
+
+                    <h3 id="PCH3"></h3>
+
+                    <p>
+                        Infraestructura y soluciones digitales
+                        para operaciones empresariales.
+                    </p>
+
+                </div>
+
+                <div class="pricing-cost">
+
+                    <div class="pricing-cost-item">
+
+                        <span>Pago único</span>
+
+                        <div class="price_block">
+                            <h4 id="Cost3"></h4><small id="Coin3"></small>
+                        </div>
+                        
+                        <p>Configuración inicial</p>
+
+                    </div>
+
+                    <div class="pricing-cost-item">
+
+                        <span>Mensualidad</span>
+
+                        <div class="price_block">
+                            <h4 id="CostM3"></h4><small id="CoinM3"></small>
+                        </div>
+
+                        <p>Servicio mensual</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="pricing-divider"></div>
+
+
+                <span class="pricing-includes">
+                    TODO LO DE MICRO,PYME y MÁS
+                </span>
+
+                <ul class="pricing-features" id="PF3"></ul>
+
+
+                <a  class="pricing-button" id="Enterprise_Btn">
+
+                    <span id="PB3"></span>
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="pricing-custom">
+
+            <div>
+
+                <span class="section-label">
+                    SOLUCIONES A MEDIDA
+                </span>
+
+                <h3>
+                    ¿Tu negocio necesita algo diferente?
+                </h3>
+
+                <p>
+                    Diseñamos soluciones digitales que combinan
+                    tecnología, sistemas y automatización de acuerdo
+                    con las necesidades de tu operación.
+                </p>
+
+            </div>
+
+            <a href="#contacto" class="pricing-custom-button">
+
+                Solicitar propuesta
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+        <p class="pricing-note">
+            * Precios en MXN. Los servicios, alcances y condiciones
+            se establecen en la propuesta comercial de cada proyecto.
+        </p>
+
+    </div>
+
+
+
+
+<!-- =====================================
+     PRAX PROJECT QUESTIONNAIRE MODAL
+===================================== -->
+
+<div class="project-modal"
+     id="ProjectModal"
+     aria-hidden="true">
+
+    <div class="project-modal-overlay"
+         id="ProjectModalOverlay"></div>
+
+    <div class="project-modal-content"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="SelectedPlanName">
+
+        <button type="button"
+                class="project-modal-close"
+                id="CloseProjectModal"
+                aria-label="Cerrar cuestionario">
+            &times;
+        </button>
+
+        <!-- ENCABEZADO -->
+        <div class="form-heading">
+
+            <span class="section-label">
+                COMENCEMOS
+            </span>
+
+            <h2>Cuéntanos sobre tu proyecto</h2>
+
+            <p>
+                Ayúdanos a conocer tu negocio y entender qué necesitas.
+            </p>
+
+        </div>
+
+        <!-- PLAN SELECCIONADO -->
+        <div class="form-plan">
+
+            <span>Plan seleccionado</span>
+
+            <h3 id="SelectedPlanName">Micro</h3>
+
+            <button type="button" id="ChangePlanBtn">
+                Cambiar de plan
+            </button>
+
+        </div>
+
+        <!-- PROGRESO -->
+        <div class="form-progress">
+
+            <div class="form-progress-info">
+
+                <span id="FormStepText">
+                    Paso 1 de 4
+                </span>
+
+                <span id="FormProgressPercent">
+                    25%
+                </span>
+
+            </div>
+
+            <div class="form-progress-track">
+
+                <div id="FormProgressFill"></div>
+
+            </div>
+
+        </div>
+
+        <!-- CUESTIONARIO -->
+        <form id="ProjectQuestionnaire">
+
+            <div id="QuestionContainer"></div>
+
+            <!-- NAVEGACIÓN -->
+            <div class="form-navigation">
+
+                <button type="button"
+                        id="FormBackBtn">
+                    Anterior
+                </button>
+
+                <button type="button"
+                        id="FormNextBtn">
+                    Continuar
+                </button>
+
+                <button type="submit"
+                        id="FormSubmitBtn"
+                        hidden>
+                    Enviar proyecto
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+</section>
 
 <!-- =========================
      ABOUT
@@ -630,7 +1056,73 @@
 
         </div>
 
+
         <div class="faq-list">
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    ¿Qué incluye el servicio de Prax Sites?
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Incluye el diseño y desarrollo de tu sitio web,
+                        dominio, hospedaje, certificado SSL y configuración
+                        técnica. Dependiendo de tu plan, también puedes
+                        contar con funcionalidades adicionales,
+                        integraciones y herramientas para administrar
+                        el contenido de tu sitio.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    ¿Tengo que pagar una cuota inicial y una mensualidad?
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Sí. Nuestros planes contemplan una inversión
+                        inicial por el diseño, configuración y desarrollo
+                        de tu sitio web, además de una suscripción mensual
+                        que cubre los servicios incluidos en tu plan,
+                        como hospedaje, infraestructura y mantenimiento.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    ¿Puedo actualizar el contenido de mi página web?
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Sí. Dependiendo de tu plan, podrás actualizar
+                        información, imágenes, servicios y otros contenidos
+                        de tu sitio mediante nuestras herramientas de
+                        administración. También podemos realizar cambios
+                        por ti.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    ¿Quién se encarga del dominio y el hospedaje?
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Nosotros nos encargamos de la configuración
+                        y administración técnica del dominio y el
+                        hospedaje incluidos en tu plan. Así no tienes
+                        que preocuparte por servidores, actualizaciones
+                        o configuraciones técnicas.
+                    </p>
+                </div>
+            </div>
 
             <div class="faq-item">
                 <button class="faq-question">
@@ -639,56 +1131,64 @@
                 </button>
                 <div class="faq-answer">
                     <p>
-                        Construimos tu sitio con buenas prácticas de
-                        SEO: estructura clara, buena velocidad y
-                        contenido bien organizado. Los resultados en
-                        buscadores dependen de varios factores y toman
-                        tiempo, pero tu sitio parte con una base sólida.
+                        Construimos nuestros sitios siguiendo buenas
+                        prácticas de SEO, con una estructura organizada,
+                        diseño adaptable y optimización técnica para
+                        buscadores. La indexación y el posicionamiento
+                        dependen de distintos factores y requieren tiempo.
                     </p>
                 </div>
             </div>
 
             <div class="faq-item">
                 <button class="faq-question">
-                    ¿Mi sitio se verá bien en el celular?
+                    ¿Mi sitio funcionará en celulares y tabletas?
                     <i class="fa-solid fa-plus"></i>
                 </button>
                 <div class="faq-answer">
                     <p>
-                        Sí. Todos nuestros sitios se diseñan para
-                        adaptarse a celular, tablet y computadora.
+                        Sí. Todos nuestros sitios están diseñados
+                        para adaptarse a celulares, tabletas y
+                        computadoras, ofreciendo una experiencia
+                        de navegación consistente en diferentes
+                        dispositivos.
                     </p>
                 </div>
             </div>
 
             <div class="faq-item">
                 <button class="faq-question">
-                    ¿Atienden pequeños negocios y emprendedores?
+                    ¿Puedo agregar nuevas funciones a mi sitio en el futuro?
                     <i class="fa-solid fa-plus"></i>
                 </button>
                 <div class="faq-answer">
                     <p>
-                        Sí. Adaptamos el alcance del proyecto a las
-                        necesidades y al presupuesto de cada negocio.
+                        Sí. Podemos ampliar tu sitio conforme crezca
+                        tu negocio, incorporando nuevas secciones,
+                        formularios, integraciones, automatizaciones
+                        y funcionalidades personalizadas. El alcance
+                        y costo dependerán de los requerimientos.
                     </p>
                 </div>
             </div>
 
             <div class="faq-item">
                 <button class="faq-question">
-                    ¿Cómo puedo solicitar una cotización?
+                    ¿Qué sucede si necesito soporte o cambios en mi sitio?
                     <i class="fa-solid fa-plus"></i>
                 </button>
                 <div class="faq-answer">
                     <p>
-                        Llena el formulario de contacto y nuestro
-                        equipo se comunicará contigo para conocer tu
-                        proyecto.
+                        Nuestro equipo puede ayudarte con soporte
+                        técnico y solicitudes de actualización.
+                        Los servicios incluidos y el alcance de los
+                        cambios dependen del plan contratado.
                     </p>
                 </div>
             </div>
 
         </div>
+
 
     </div>
 
@@ -832,8 +1332,22 @@
             </p>
 
             <div class="socials">
-                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a
+                    href="https://www.facebook.com/profile.php?id=100064428680265"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook"
+                >
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a 
+                    href="https://www.instagram.com/praxgroup.mx/"
+                    target="_blank"
+                    rel="noopener noreferrer" 
+                    aria-label="Instagram"
+                >
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
                 <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
             </div>
 
@@ -886,11 +1400,11 @@
 ========================= -->
 
 <a
-    href="https://wa.me/522225551234"
+    href="https://wa.me/522221706782?text=Hola%2C%20necesito%20ayuda.%20%C2%BFPodr%C3%ADan%20apoyarme%2C%20por%20favor%3F"
     class="whatsapp"
     target="_blank"
     rel="noopener"
-    aria-label="Contactar por WhatsApp"
+    aria-label="Solicitar ayuda por WhatsApp"
 >
     <i class="fa-brands fa-whatsapp"></i>
 
