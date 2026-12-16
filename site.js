@@ -171,7 +171,22 @@ applyLogos().then((data) => {
 
             container.replaceChildren(img);
         }
+        function RenderFavicon(IconPath) {
+
+            let Favicon = document.querySelector("link[rel~='icon']");
+
+            if (!Favicon) {
+                Favicon = document.createElement("link");
+                Favicon.rel = "shortcut icon";
+                document.head.appendChild(Favicon);
+            }
+
+            Favicon.href = IconPath;
+        }
+
+RenderFavicon("Images/Cbicon.png");
         renderLogo("BrandMark", data.Sites.Full);
+        renderLogo("MobileBrandMark", data.Sites.FullLight);
         renderLogo("B_logo", data.Sites.FullLight);
     
 });
@@ -1317,6 +1332,92 @@ Pricing().then((data) => {
 
 
 
+function InitializeMobileMenu() {
+
+    const Menu = document.getElementById("mobileMenu");
+    const Toggle = document.getElementById("mobileMenuBtn");
+
+    const CloseBtn = document.getElementById("mobileMenuClose");
+
+    if (CloseBtn) {
+        CloseBtn.addEventListener("click", CloseMenu);
+    }
+
+    if (!Menu || !Toggle) return;
+
+    const Icon = Toggle.querySelector("i");
+
+    function CloseMenu() {
+
+        Menu.classList.remove("active");
+        Toggle.classList.remove("active");
+        document.body.classList.remove("menu-open");
+
+        if (Icon) {
+            Icon.classList.replace("fa-xmark", "fa-bars");
+        }
+
+        Toggle.setAttribute("aria-label", "Abrir menú");
+        Toggle.setAttribute("aria-expanded", "false");
+
+    }
+
+    function OpenMenu() {
+
+        Menu.classList.add("active");
+        Toggle.classList.add("active");
+        document.body.classList.add("menu-open");
+
+        if (Icon) {
+            Icon.classList.replace("fa-bars", "fa-xmark");
+        }
+
+        Toggle.setAttribute("aria-label", "Cerrar menú");
+        Toggle.setAttribute("aria-expanded", "true");
+
+    }
+
+    // Toggle menu
+    Toggle.addEventListener("click", () => {
+
+        const IsOpen = Menu.classList.contains("active");
+
+        IsOpen ? CloseMenu() : OpenMenu();
+
+    });
+
+    // Close when selecting a link
+    Menu.querySelectorAll("a").forEach(Link => {
+
+        Link.addEventListener("click", CloseMenu);
+
+    });
+
+    // Close when clicking outside
+    document.addEventListener("click", Event => {
+
+        if (
+            Menu.classList.contains("active") &&
+            !Menu.contains(Event.target) &&
+            !Toggle.contains(Event.target)
+        ) {
+            CloseMenu();
+        }
+
+    });
+
+    // Close with Escape
+    document.addEventListener("keydown", Event => {
+
+        if (Event.key === "Escape") {
+            CloseMenu();
+        }
+
+    });
+
+}
+
+document.addEventListener("DOMContentLoaded", InitializeMobileMenu);
 
 
 
@@ -1529,14 +1630,6 @@ document.addEventListener("click", function (e) {
 
 
 });
-
-
-
-
-
-
-
-
 
 
 document.addEventListener("DOMContentLoaded", () => {
